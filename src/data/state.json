@@ -1,0 +1,49 @@
+{
+  "run_id": "run-20261129-230908",
+  "step": "complete",
+  "decisions": [
+    "scout DONE",
+    "analyst DONE",
+    "skeptic DONE",
+    "risk BLOCKED",
+    "dashboard written to /workspace/trading-desk/dashboard.html",
+    "2026-11-29 22:54 ET: Robert set ACCOUNT_EQUITY=300 USD and approved the complete setup (setup only).",
+    "scout DONE",
+    "analyst DONE",
+    "skeptic DONE",
+    "risk BLOCKED",
+    "dashboard written to /workspace/trading-desk/dashboard.html",
+    "scout DONE",
+    "analyst DONE",
+    "skeptic DONE",
+    "risk BLOCKED",
+    "dashboard written to /workspace/trading-desk/dashboard.html",
+    "2026-12-20: Robert switched the desk to a $5,000 paper account (account.mode=paper) with Alpaca Paper Trading as the chosen paper venue, pending Alpaca connector auth. Percentage limits unchanged. Live trading off, per-order approval on, scanner stays paused."
+  ],
+  "failures": [],
+  "pending": [
+    "Venue connections before any live action",
+    "Per-order approval in chat before any live action"
+  ],
+  "kill_switch": {
+    "active": false,
+    "reason": null,
+    "activated_at": null
+  },
+  "updated_at": "2026-11-29T23:09:56-05:00",
+  "setup": {
+    "approved": true,
+    "approved_at": "2026-11-29T22:54:00-05:00",
+    "approved_at_label": "2026-11-29 22:54 ET",
+    "approved_by": "Robert Broccoli",
+    "scope": "complete setup only; does not authorize any live order",
+    "account_equity": 300,
+    "currency": "USD"
+  },
+  "paper_trading": {
+    "account_usd": 5000,
+    "venue": "alpaca",
+    "connection_status": "pending Alpaca connector auth",
+    "scanner_routine": "paused"
+  }
+}

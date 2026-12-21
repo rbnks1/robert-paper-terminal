@@ -1,0 +1,1406 @@
+{
+  "fetched_at": "2026-12-20T17:23:11-05:00",
+  "feeds": [
+    {
+      "id": "coindesk",
+      "name": "CoinDesk RSS",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "kind": "rss"
+    },
+    {
+      "id": "cointelegraph",
+      "name": "Cointelegraph RSS",
+      "url": "https://cointelegraph.com/rss",
+      "kind": "rss"
+    },
+    {
+      "id": "yahoo_finance",
+      "name": "Yahoo Finance headlines RSS",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "kind": "rss"
+    },
+    {
+      "id": "sec_edgar",
+      "name": "SEC EDGAR current filings (Atom)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "kind": "atom"
+    }
+  ],
+  "items": [
+    {
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "published_at": "2026-12-20T17:21:27-05:00",
+      "published_raw": "Sun, 20 Dec 2026 22:21:27 +0000",
+      "summary": "The two new commissioners for each agency \u2014 including one Democrat each \u2014 will soon be weighing in on policies for crypto, prediction markets and other sectors.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "We Decoded Robert Kiyosaki\u2019s Cryptic Post After His Crypto Exit",
+      "link": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "published_at": "2026-12-20T17:09:08-05:00",
+      "published_raw": "Sun, 20 Dec 2026 22:09:08 +0000",
+      "summary": "Robert Kiyosaki's bplist00 post on X fuels AI fears after his crypto exit. Weigh bear and bull cases against current cryptography facts.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "Is the AI Elliptic Curve Paper Really of \u2018Zero Practical Concern\u2019 for Bitcoin?",
+      "link": "https://unchainedcrypto.com/is-the-ai-elliptic-curve-paper-really-of-zero-practical-concern-for-bitcoin/?.tsrc=rss",
+      "published_at": "2026-12-20T17:00:00-05:00",
+      "published_raw": "Sun, 20 Dec 2026 22:00:00 +0000",
+      "summary": "Infinex founder Kain Warwick pushes back on Adam Back\u2019s \u201czero practical concern\u201d verdict on an AI-assisted elliptic curve paper, while security expert Taylor Monahan says it\u2019s no reason to dump your Bitcoin. From Unchained, the no-hype resource for all things crypto.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY\u2019s Rate",
+      "link": "https://247wallst.com/investing/etf/2026/12/20/spy-holders-pay-about-687-4-million-a-year-in-fees-spym-tracks-the-same-sp-500-for-less-than-a-quarter-of-spys-rate/?.tsrc=rss",
+      "published_at": "2026-12-20T16:33:46-05:00",
+      "published_raw": "Sun, 20 Dec 2026 21:33:46 +0000",
+      "summary": "Your S&P 500 fund deducts its fee quietly, in up years, down years, and flat ones. State Street sells a near-identical twin that charges far less, so what are SPY holders actually getting for the difference?",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [
+        "NEAR",
+        "SPY"
+      ],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
+      "link": "https://www.fool.com/investing/2026/12/20/spacexs-2-biggest-ai-customers-pay-it-billions-of-dollars-a-year-heres-what-happens-to-the-stock-if-ai-spending-stalls/?.tsrc=rss",
+      "published_at": "2026-12-20T16:20:02-05:00",
+      "published_raw": "Sun, 20 Dec 2026 21:20:02 +0000",
+      "summary": "Space Exploration Technologies' AI segment now brings in over half its revenue, and it relies heavily on two customers.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss",
+      "published_at": "2026-12-20T16:07:03-05:00",
+      "published_raw": "Sun, 20 Dec 2026 21:07:03 +0000",
+      "summary": "NVIDIA (NasdaqGS: NVDA) faces fresh regulatory pressure after the U.S. Senate passed broad AI chip export control legislation in December 2026. The Senate package targets advanced semiconductor exports and tightens oversight of AI hardware shipments to countries flagged for national security concerns, including China. Nvidia introduced a new global revenue sharing model for AI chips that aims to t",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [
+        "NVDA"
+      ],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "Dubai\u2019s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP?",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/20/dubais-new-stablecoin-rules-could-give-rlusd-an-edge-over-usdt-what-does-it-mean-for-xrp/?.tsrc=rss",
+      "published_at": "2026-12-20T16:05:10-05:00",
+      "published_raw": "Sun, 20 Dec 2026 21:05:10 +0000",
+      "summary": "Dubai's financial hub just wrote a reserve test that Ripple's stablecoin passes and the world's biggest one flunks. Yet the token that shares Ripple's name may be watching from the sidelines. Who actually profits from this regulatory win?",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [
+        "XRP"
+      ],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "Musk: \u201cAll Signs Suggest\u201d Grok 4.9 \u201cWill Be Strong,\u201d Due in About a Month. Anthropic Should Watch January",
+      "link": "https://www.tikr.com/blog/musk-all-signs-suggest-grok-4-9-will-be-strong-due-in-about-a-month-anthropic-should-watch-january?ref=yahoofinance&tlnk=yf-261220-jhr3xwjw&.tsrc=rss",
+      "published_at": "2026-12-20T16:04:55-05:00",
+      "published_raw": "Sun, 20 Dec 2026 21:04:55 +0000",
+      "summary": "Key TakeawaysElon Musk says Grok 4. 9, built on SpaceX\u2019s 1.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
+      "link": "https://www.fool.com/investing/2026/12/20/warren-buffett-said-pricing-power-is-what-matters-most-these-3-consumer-stocks-have-plenty-of-it/?.tsrc=rss",
+      "published_at": "2026-12-20T15:50:02-05:00",
+      "published_raw": "Sun, 20 Dec 2026 20:50:02 +0000",
+      "summary": "Costco, Herm\u00e8s, and Ferrari each get customers to pay up in a different way, and I think that ability matters even more when prices stay high.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
+      "link": "https://www.fool.com/investing/2026/12/20/nuscale-stock-has-lost-about-80-in-2026-here-s-the-price-i-expect-at-the-end-of-2027/?.tsrc=rss",
+      "published_at": "2026-12-20T15:47:02-05:00",
+      "published_raw": "Sun, 20 Dec 2026 20:47:02 +0000",
+      "summary": "The reactor developer sells for less than the cash on its books, and I still don't expect a rebound.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "Unresolved questions orbit Kazakhstan\u2019s Data Center Valley megaproject",
+      "link": "http://www.intellinews.com/unresolved-questions-orbit-kazakhstans-data-center-valley-megaproject/?.tsrc=rss",
+      "published_at": "2026-12-20T15:21:15-05:00",
+      "published_raw": "Sun, 20 Dec 2026 20:21:15 +0000",
+      "summary": "Nvidia\u2019s participation in Kazakhstan\u2019s Data Center Valley megaproject is \u201cmore of a PR stunt\u201d than anything else, according to one observer, whose remarks underline how the investment is mired in uncertainty. Data Center Valley in northeastern Kazakhstan, which also involves a deal with US-based Firebird, is meant to deliver at least 1 gigawatt of computing capacity by 2029 \u2013 but the funding, fina",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [
+        "NVDA"
+      ],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027",
+      "link": "https://www.fool.com/investing/2026/12/20/magnificent-seven-ranked-stocks-buy-and-which-avoid-in-2027/?.tsrc=rss",
+      "published_at": "2026-12-20T15:05:01-05:00",
+      "published_raw": "Sun, 20 Dec 2026 20:05:01 +0000",
+      "summary": "Here are all the \"Magnificent Seven\" stocks heading into 2027, from best to worst.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
+      "link": "https://www.fool.com/investing/2026/12/20/2-space-stocks-that-have-lost-more-than-half-their-value-since-may-i-think-both-are-worth-owning-through-2030/?.tsrc=rss",
+      "published_at": "2026-12-20T14:43:01-05:00",
+      "published_raw": "Sun, 20 Dec 2026 19:43:01 +0000",
+      "summary": "Both stocks have lost more than half their value since May, and each has one thing to prove in 2027.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "\u201cClose to a Trillion Dollars\u201d of AI Debt Is Coming. Oracle and CoreWeave Will Pay Up to Get Theirs",
+      "link": "https://www.tikr.com/blog/close-to-a-trillion-dollars-of-ai-debt-is-coming-oracle-and-coreweave-will-pay-up-to-get-theirs?ref=yahoofinance&tlnk=yf-261220-c83mr8p3&.tsrc=rss",
+      "published_at": "2026-12-20T14:21:03-05:00",
+      "published_raw": "Sun, 20 Dec 2026 19:21:03 +0000",
+      "summary": "Key TakeawaysKevin Simpson of Capital Wealth Planning expects close to $1 trillion of AI-related debt to hit the market next year. With that much supply, Oracle and CoreWeave, the most stretched borrowers, will likely have to pay higher rates to win buyers.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "Opinion: The Market Is Pricing In \u201can AV Apocalypse\u201d for Uber That Isn\u2019t Coming, per Scott Galloway",
+      "link": "https://www.tikr.com/blog/opinion-the-market-is-pricing-in-an-av-apocalypse-for-uber-that-isnt-coming-per-scott-galloway?ref=yahoofinance&tlnk=yf-261220-rqvrv74j&.tsrc=rss",
+      "published_at": "2026-12-20T14:20:59-05:00",
+      "published_raw": "Sun, 20 Dec 2026 19:20:59 +0000",
+      "summary": "Key TakeawaysUber trades at 15x forward earnings, well below its three-year average of 24x, after a Wall Street firm downgraded both Uber and Lyft over robotaxi competition. Scott Galloway says the market is pricing in a robotaxi disaster that isn\u2019t coming, because Uber is putting other companies\u2019 self-driving cars on its own app.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-drew-death-spiral-190813699.html?.tsrc=rss",
+      "published_at": "2026-12-20T14:08:13-05:00",
+      "published_raw": "Sun, 20 Dec 2026 19:08:13 +0000",
+      "summary": "Economist Peter Schiff labeled Strategy (MSTR) a \"death spiral\" on 20 December 2026, tying its fate to future Bitcoin prices. Schiff argued that Strategy cannot survive if Bitcoin trades below $20,000 in 2027, framing that level as a breaking point. He highlighted Strategy's use of common stock sales to support its preferred share structure and pointed to potential shareholder lawsuits. Schiff's \"",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
+      "link": "https://www.fool.com/investing/2026/12/20/3-things-that-will-determine-what-happens-to-nvidia-stock-in-2027/?.tsrc=rss",
+      "published_at": "2026-12-20T14:05:01-05:00",
+      "published_raw": "Sun, 20 Dec 2026 19:05:01 +0000",
+      "summary": "Wondering what's next for Nvidia? These factors will play important roles in shaping the stock's 2027 performance.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [
+        "NVDA"
+      ],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-20T14:00:00-05:00",
+      "published_raw": "Sun, 20 Dec 2026 19:00:00 +0000",
+      "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler\u2019s Digest 2026 year in review.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "3 Things to Know About Twenty One Capital's Q3",
+      "link": "https://www.fool.com/earnings/takeaways/2026/12/20/twenty-one-capital-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "published_at": "2026-12-20T13:44:48-05:00",
+      "published_raw": "Sun, 20 Dec 2026 18:44:48 +0000",
+      "summary": "Twenty One Capital, which holds 43,514 Bitcoin, is looking to buy cash-generating businesses and is considering share repurchases.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
+      "link": "https://www.fool.com/investing/2026/12/20/wall-street-s-shadow-banks-are-quietly-paying-up-to-11-in-dividends-did-the-fed-just-give-them-a-2027-tailwind/?.tsrc=rss",
+      "published_at": "2026-12-20T13:37:01-05:00",
+      "published_raw": "Sun, 20 Dec 2026 18:37:01 +0000",
+      "summary": "The Federal Reserve just raised interest rates, creating a potentially favorable backdrop for certain nonbank lenders. Here are three high-yielding dividend stocks that could benefit in 2027 -- and the risks investors shouldn't ignore.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+      "link": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss",
+      "published_at": "2026-12-20T13:29:42-05:00",
+      "published_raw": "Sun, 20 Dec 2026 18:29:42 +0000",
+      "summary": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [
+        "NVDA"
+      ],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
+      "link": "https://beincrypto.com/bitgo-beats-coinbase-top-crypto-custodian/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "published_at": "2026-12-20T13:26:00-05:00",
+      "published_raw": "Sun, 20 Dec 2026 18:26:00 +0000",
+      "summary": "BitGo leads Coinbase, which holds BlackRock's Bitcoin, by 0.8 points among 21 crypto custodians on the BeInCrypto Live Index.",
+      "source_id": "yahoo_finance",
+      "source_name": "Yahoo Finance headlines RSS",
+      "source_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "How the fight against financial crime is helping criminals",
+      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-20T09:00:00-05:00",
+      "published_raw": "Sun, 20 Dec 2026 14:00:00 +0000",
+      "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they\u2019re addressing that risk.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Here\u2019s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-20T07:15:00-05:00",
+      "published_raw": "Sun, 20 Dec 2026 12:15:00 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-20T06:53:00-05:00",
+      "published_raw": "Sun, 20 Dec 2026 11:53:00 +0000",
+      "summary": "Microsoft \u200bwill advance its transition \u200bto hybrid cryptography to end-2027 from 2029.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "MSFT"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-20T04:05:00-05:00",
+      "published_raw": "Sun, 20 Dec 2026 09:05:00 +0000",
+      "summary": "Developers have scheduled two upgrades for the Heg\u00f3t\u00e1 fork next year",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "ETH"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-20T02:43:00-05:00",
+      "published_raw": "Sun, 20 Dec 2026 07:43:00 +0000",
+      "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "NEAR"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "published_at": "2026-12-19T10:00:00-05:00",
+      "published_raw": "Sat, 19 Dec 2026 15:00:00 +0000",
+      "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "published_at": "2026-12-19T08:00:00-05:00",
+      "published_raw": "Sat, 19 Dec 2026 13:00:00 +0000",
+      "summary": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT\u2019s backing. Tether pointed to its separate $20 billion portfolio as a potential source.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "published_at": "2026-12-19T07:39:00-05:00",
+      "published_raw": "Sat, 19 Dec 2026 12:39:00 +0000",
+      "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [
+        "BTC",
+        "ETH"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "4 - Park Winifred (0001743162) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1743162/000117760926000096/0001177609-26-000096-index.htm",
+      "published_at": "2026-12-18T21:56:06-05:00",
+      "published_raw": "2026-12-18T21:56:06-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001177609-26-000096 Size: 1 MB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - FIVE BELOW, INC (0001177609) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000096/0001177609-26-000096-index.htm",
+      "published_at": "2026-12-18T21:56:06-05:00",
+      "published_raw": "2026-12-18T21:56:06-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001177609-26-000096 Size: 1 MB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Pinsak Christopher P (0001512516) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1512516/000119312526503603/0001193125-26-503603-index.htm",
+      "published_at": "2026-12-18T21:55:04-05:00",
+      "published_raw": "2026-12-18T21:55:04-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503603 Size: 8 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - BJs RESTAURANTS INC (0001013488) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1013488/000119312526503603/0001193125-26-503603-index.htm",
+      "published_at": "2026-12-18T21:55:04-05:00",
+      "published_raw": "2026-12-18T21:55:04-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503603 Size: 8 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Ryan Robert John Andrew (0002011790) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/2011790/000147793226007649/0001477932-26-007649-index.htm",
+      "published_at": "2026-12-18T21:51:34-05:00",
+      "published_raw": "2026-12-18T21:51:34-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001477932-26-007649 Size: 5 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - ASP Isotopes Inc. (0001921865) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007649/0001477932-26-007649-index.htm",
+      "published_at": "2026-12-18T21:51:34-05:00",
+      "published_raw": "2026-12-18T21:51:34-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001477932-26-007649 Size: 5 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "144 - Ryan Robert John Andrew (0002011790) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/2011790/000147793226007648/0001477932-26-007648-index.htm",
+      "published_at": "2026-12-18T21:50:15-05:00",
+      "published_raw": "2026-12-18T21:50:15-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001477932-26-007648 Size: 4 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "144 - ASP Isotopes Inc. (0001921865) (Subject)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007648/0001477932-26-007648-index.htm",
+      "published_at": "2026-12-18T21:50:15-05:00",
+      "published_raw": "2026-12-18T21:50:15-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001477932-26-007648 Size: 4 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Gorley Michael (0002012446) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/2012446/000147793226007647/0001477932-26-007647-index.htm",
+      "published_at": "2026-12-18T21:45:39-05:00",
+      "published_raw": "2026-12-18T21:45:39-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001477932-26-007647 Size: 5 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - ASP Isotopes Inc. (0001921865) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007647/0001477932-26-007647-index.htm",
+      "published_at": "2026-12-18T21:45:39-05:00",
+      "published_raw": "2026-12-18T21:45:39-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001477932-26-007647 Size: 5 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "144 - Gorley Michael (0002012446) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/2012446/000147793226007646/0001477932-26-007646-index.htm",
+      "published_at": "2026-12-18T21:45:06-05:00",
+      "published_raw": "2026-12-18T21:45:06-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001477932-26-007646 Size: 4 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "144 - ASP Isotopes Inc. (0001921865) (Subject)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007646/0001477932-26-007646-index.htm",
+      "published_at": "2026-12-18T21:45:06-05:00",
+      "published_raw": "2026-12-18T21:45:06-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001477932-26-007646 Size: 4 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "3 - Taw Richard Llewellyn III (0002171149) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/2171149/000149315226057534/0001493152-26-057534-index.htm",
+      "published_at": "2026-12-18T21:36:36-05:00",
+      "published_raw": "2026-12-18T21:36:36-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057534 Size: 3 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "3 - GBT Technologies Inc. (0001471781) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1471781/000149315226057534/0001493152-26-057534-index.htm",
+      "published_at": "2026-12-18T21:36:36-05:00",
+      "published_raw": "2026-12-18T21:36:36-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057534 Size: 3 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "SCHEDULE 13D - HANSOH PHARMA INTERNATIONAL Ltd (0002168387) (Filed by)",
+      "link": "https://www.sec.gov/Archives/edgar/data/2168387/000119312526503598/0001193125-26-503598-index.htm",
+      "published_at": "2026-12-18T21:35:25-05:00",
+      "published_raw": "2026-12-18T21:35:25-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503598 Size: 406 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "SCHEDULE 13D - Avere Therapeutics, Inc. (0001661059) (Subject)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526503598/0001193125-26-503598-index.htm",
+      "published_at": "2026-12-18T21:35:25-05:00",
+      "published_raw": "2026-12-18T21:35:25-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503598 Size: 406 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - O'Connor Casey (0001954429) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1954429/000162828026080518/0001628280-26-080518-index.htm",
+      "published_at": "2026-12-18T21:32:56-05:00",
+      "published_raw": "2026-12-18T21:32:56-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001628280-26-080518 Size: 13 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Stitch Fix, Inc. (0001576942) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576942/000162828026080518/0001628280-26-080518-index.htm",
+      "published_at": "2026-12-18T21:32:56-05:00",
+      "published_raw": "2026-12-18T21:32:56-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001628280-26-080518 Size: 13 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "SCHEDULE 13D - Quantinum Investment Co., Ltd. (0002171071) (Filed by)",
+      "link": "https://www.sec.gov/Archives/edgar/data/2171071/000110465926139284/0001104659-26-139284-index.htm",
+      "published_at": "2026-12-18T21:31:38-05:00",
+      "published_raw": "2026-12-18T21:31:38-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001104659-26-139284 Size: 22 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "SCHEDULE 13D - Liminatus Pharma, Inc. (0001971387) (Subject)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1971387/000110465926139284/0001104659-26-139284-index.htm",
+      "published_at": "2026-12-18T21:31:38-05:00",
+      "published_raw": "2026-12-18T21:31:38-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001104659-26-139284 Size: 22 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "3 - Kang Sunghee (0002170802) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/2170802/000110465926139283/0001104659-26-139283-index.htm",
+      "published_at": "2026-12-18T21:30:10-05:00",
+      "published_raw": "2026-12-18T21:30:10-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001104659-26-139283 Size: 4 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "3 - Liminatus Pharma, Inc. (0001971387) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1971387/000110465926139283/0001104659-26-139283-index.htm",
+      "published_at": "2026-12-18T21:30:10-05:00",
+      "published_raw": "2026-12-18T21:30:10-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001104659-26-139283 Size: 4 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Aufderhaar David (0001971349) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1971349/000162828026080516/0001628280-26-080516-index.htm",
+      "published_at": "2026-12-18T21:27:32-05:00",
+      "published_raw": "2026-12-18T21:27:32-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001628280-26-080516 Size: 13 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Stitch Fix, Inc. (0001576942) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576942/000162828026080516/0001628280-26-080516-index.htm",
+      "published_at": "2026-12-18T21:27:32-05:00",
+      "published_raw": "2026-12-18T21:27:32-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001628280-26-080516 Size: 13 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Baer Matt (0001982002) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1982002/000162828026080515/0001628280-26-080515-index.htm",
+      "published_at": "2026-12-18T21:26:40-05:00",
+      "published_raw": "2026-12-18T21:26:40-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001628280-26-080515 Size: 13 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Stitch Fix, Inc. (0001576942) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576942/000162828026080515/0001628280-26-080515-index.htm",
+      "published_at": "2026-12-18T21:26:40-05:00",
+      "published_raw": "2026-12-18T21:26:40-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001628280-26-080515 Size: 13 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "X-17A-5 - SORSBY FINANCIAL CORP. (0001002196) (Filer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1002196/000100219626000001/0001002196-26-000001-index.htm",
+      "published_at": "2026-12-18T21:23:51-05:00",
+      "published_raw": "2026-12-18T21:23:51-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001002196-26-000001 Size: 1 MB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Sreedhararaj Sreekanth (0002144919) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/2144919/000162828026080511/0001628280-26-080511-index.htm",
+      "published_at": "2026-12-18T21:20:27-05:00",
+      "published_raw": "2026-12-18T21:20:27-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001628280-26-080511 Size: 4 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Stitch Fix, Inc. (0001576942) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576942/000162828026080511/0001628280-26-080511-index.htm",
+      "published_at": "2026-12-18T21:20:27-05:00",
+      "published_raw": "2026-12-18T21:20:27-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001628280-26-080511 Size: 4 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Goel Rajeev K. (0001833511) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1833511/000183351126000045/0001833511-26-000045-index.htm",
+      "published_at": "2026-12-18T21:15:45-05:00",
+      "published_raw": "2026-12-18T21:15:45-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001833511-26-000045 Size: 24 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - PubMatic, Inc. (0001422930) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1422930/000183351126000045/0001833511-26-000045-index.htm",
+      "published_at": "2026-12-18T21:15:45-05:00",
+      "published_raw": "2026-12-18T21:15:45-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001833511-26-000045 Size: 24 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Kumar Mukul (0001833462) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1833462/000183346226000024/0001833462-26-000024-index.htm",
+      "published_at": "2026-12-18T21:14:26-05:00",
+      "published_raw": "2026-12-18T21:14:26-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001833462-26-000024 Size: 9 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - PubMatic, Inc. (0001422930) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1422930/000183346226000024/0001833462-26-000024-index.htm",
+      "published_at": "2026-12-18T21:14:26-05:00",
+      "published_raw": "2026-12-18T21:14:26-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001833462-26-000024 Size: 9 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "X-17A-5 - TD SECURITIES (USA) LLC (0000803012) (Filer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/803012/000080301226000067/0000803012-26-000067-index.htm",
+      "published_at": "2026-12-18T21:08:29-05:00",
+      "published_raw": "2026-12-18T21:08:29-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0000803012-26-000067 Size: 2 MB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Zhao Bin (0001843236) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526503587/0001193125-26-503587-index.htm",
+      "published_at": "2026-12-18T21:03:10-05:00",
+      "published_raw": "2026-12-18T21:03:10-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503587 Size: 9 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Agora, Inc. (0001802883) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526503587/0001193125-26-503587-index.htm",
+      "published_at": "2026-12-18T21:03:10-05:00",
+      "published_raw": "2026-12-18T21:03:10-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503587 Size: 9 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Taneja Vaibhav (0001771340) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1771340/000110465926139278/0001104659-26-139278-index.htm",
+      "published_at": "2026-12-18T21:00:05-05:00",
+      "published_raw": "2026-12-18T21:00:05-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001104659-26-139278 Size: 8 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - Tesla, Inc. (0001318605) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926139278/0001104659-26-139278-index.htm",
+      "published_at": "2026-12-18T21:00:05-05:00",
+      "published_raw": "2026-12-18T21:00:05-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001104659-26-139278 Size: 8 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [
+        "TSLA"
+      ],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - BERKSHIRE HATHAWAY INC (0001067983) (Reporting)",
+      "link": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm",
+      "published_at": "2026-12-18T20:54:04-05:00",
+      "published_raw": "2026-12-18T20:54:04-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503585 Size: 16 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "4 - DELTA AIR LINES, INC. (0000027904) (Issuer)",
+      "link": "https://www.sec.gov/Archives/edgar/data/27904/000119312526503585/0001193125-26-503585-index.htm",
+      "published_at": "2026-12-18T20:54:04-05:00",
+      "published_raw": "2026-12-18T20:54:04-05:00",
+      "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503585 Size: 16 KB",
+      "source_id": "sec_edgar",
+      "source_name": "SEC EDGAR current filings (Atom)",
+      "source_feed": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:11-05:00"
+    },
+    {
+      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+      "published_at": "2026-12-18T18:42:28-05:00",
+      "published_raw": "Fri, 18 Dec 2026 23:42:28 +0000",
+      "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T17:05:48-05:00",
+      "published_raw": "Fri, 18 Dec 2026 22:05:48 +0000",
+      "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
+      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T16:31:21-05:00",
+      "published_raw": "Fri, 18 Dec 2026 21:31:21 +0000",
+      "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T16:09:22-05:00",
+      "published_raw": "Fri, 18 Dec 2026 21:09:22 +0000",
+      "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T15:49:01-05:00",
+      "published_raw": "Fri, 18 Dec 2026 20:49:01 +0000",
+      "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T15:42:03-05:00",
+      "published_raw": "Fri, 18 Dec 2026 20:42:03 +0000",
+      "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
+      "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+      "published_at": "2026-12-18T14:09:13-05:00",
+      "published_raw": "Fri, 18 Dec 2026 19:09:13 +0000",
+      "summary": "The Digital Share Bridge, slated for early 2027, aims to allow investors to convert traditional shares into blockchain-based digital ones within seconds without changing ownership rights.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+      "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+      "published_at": "2026-12-18T14:02:37-05:00",
+      "published_raw": "Fri, 18 Dec 2026 19:02:37 +0000",
+      "summary": "Strijers will report directly to CEO Brian Armstrong as Coinbase moves the exchange out of its institutional division. Two senior executives have also left the company.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T12:40:44-05:00",
+      "published_raw": "Fri, 18 Dec 2026 17:40:44 +0000",
+      "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Bitget secures Dubai license for spot and margin crypto trading",
+      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T09:35:31-05:00",
+      "published_raw": "Fri, 18 Dec 2026 14:35:31 +0000",
+      "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+      "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T08:51:47-05:00",
+      "published_raw": "Fri, 18 Dec 2026 13:51:47 +0000",
+      "summary": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Bitcoin\u2019s year in summary: More pain, less gain",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+      "published_at": "2026-12-18T07:22:40-05:00",
+      "published_raw": "Fri, 18 Dec 2026 12:22:40 +0000",
+      "summary": "Your day-ahead look for Dec. 18, 2026",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T07:00:07-05:00",
+      "published_raw": "Fri, 18 Dec 2026 12:00:07 +0000",
+      "summary": "Liquidation revenue from December\u2019s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "ETH"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T06:03:17-05:00",
+      "published_raw": "Fri, 18 Dec 2026 11:03:17 +0000",
+      "summary": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
+      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+      "published_at": "2026-12-18T05:37:46-05:00",
+      "published_raw": "Fri, 18 Dec 2026 10:37:46 +0000",
+      "summary": "After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft",
+      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T04:54:19-05:00",
+      "published_raw": "Fri, 18 Dec 2026 09:54:19 +0000",
+      "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "published_at": "2026-12-18T02:52:10-05:00",
+      "published_raw": "Fri, 18 Dec 2026 07:52:10 +0000",
+      "summary": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T02:24:15-05:00",
+      "published_raw": "Fri, 18 Dec 2026 07:24:15 +0000",
+      "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "BTC",
+        "ETH"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "published_at": "2026-12-18T00:30:56-05:00",
+      "published_raw": "Fri, 18 Dec 2026 05:30:56 +0000",
+      "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
+      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T23:43:46-05:00",
+      "published_raw": "Fri, 18 Dec 2026 04:43:46 +0000",
+      "summary": "Crypto firms have warned that Ethereum developers\u2019 choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "ETH"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T20:45:14-05:00",
+      "published_raw": "Fri, 18 Dec 2026 01:45:14 +0000",
+      "summary": "The launch adds to competition among crypto exchanges racing to become \u201ceverything exchanges\u201d in Australia and globally. ",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T19:18:02-05:00",
+      "published_raw": "Fri, 18 Dec 2026 00:18:02 +0000",
+      "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform. ",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T17:02:28-05:00",
+      "published_raw": "Thu, 17 Dec 2026 22:02:28 +0000",
+      "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI\u2019s IPOs could suck investment from crypto over the next six months.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "published_at": "2026-12-17T16:47:02-05:00",
+      "published_raw": "Thu, 17 Dec 2026 21:47:02 +0000",
+      "summary": "Block didn\u2019t maintain an effective anti-money laundering program, the DOJ said.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T16:44:08-05:00",
+      "published_raw": "Thu, 17 Dec 2026 21:44:08 +0000",
+      "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "ETH",
+        "UNI"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Japan\u2019s megabanks near stablecoin trading approval: Report",
+      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T15:55:43-05:00",
+      "published_raw": "Thu, 17 Dec 2026 20:55:43 +0000",
+      "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "NEAR"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "published_at": "2026-12-17T15:44:33-05:00",
+      "published_raw": "Thu, 17 Dec 2026 20:44:33 +0000",
+      "summary": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T15:05:06-05:00",
+      "published_raw": "Thu, 17 Dec 2026 20:05:06 +0000",
+      "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "ETH",
+        "SOL"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T13:45:33-05:00",
+      "published_raw": "Thu, 17 Dec 2026 18:45:33 +0000",
+      "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil\u2019s Senate passed a bill to shield customers\u2019 crypto assets from corporate creditors.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Coinbase\u2019s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+      "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "published_at": "2026-12-17T13:00:00-05:00",
+      "published_raw": "Thu, 17 Dec 2026 18:00:00 +0000",
+      "summary": "The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures.",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [
+        "ETH",
+        "UNI"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T12:35:38-05:00",
+      "published_raw": "Thu, 17 Dec 2026 17:35:38 +0000",
+      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "BTC"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T12:12:06-05:00",
+      "published_raw": "Thu, 17 Dec 2026 17:12:06 +0000",
+      "summary": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+      "published_at": "2026-12-17T11:11:38-05:00",
+      "published_raw": "Thu, 17 Dec 2026 16:11:38 +0000",
+      "summary": "",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk RSS",
+      "source_feed": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T09:00:00-05:00",
+      "published_raw": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    },
+    {
+      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T08:13:17-05:00",
+      "published_raw": "Thu, 17 Dec 2026 13:13:17 +0000",
+      "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+      "source_id": "cointelegraph",
+      "source_name": "Cointelegraph RSS",
+      "source_feed": "https://cointelegraph.com/rss",
+      "assets_mentioned": [
+        "BTC",
+        "ETH"
+      ],
+      "fetched_at": "2026-12-20T17:23:10-05:00"
+    }
+  ],
+  "errors": [],
+  "metas": [
+    {
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "fetched_at": "2026-12-20T17:23:10-05:00",
+      "attempt": 1,
+      "source": "CoinDesk RSS",
+      "http_status": 200,
+      "content_type": "application/xml"
+    },
+    {
+      "url": "https://cointelegraph.com/rss",
+      "fetched_at": "2026-12-20T17:23:10-05:00",
+      "attempt": 1,
+      "source": "Cointelegraph RSS",
+      "http_status": 200,
+      "content_type": "application/xml; charset=utf-8"
+    },
+    {
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US",
+      "fetched_at": "2026-12-20T17:23:11-05:00",
+      "attempt": 1,
+      "source": "Yahoo Finance headlines RSS",
+      "http_status": 200,
+      "content_type": "application/xml"
+    },
+    {
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom",
+      "fetched_at": "2026-12-20T17:23:11-05:00",
+      "attempt": 1,
+      "source": "SEC EDGAR current filings (Atom)",
+      "http_status": 200,
+      "content_type": "application/xml; charset=utf-8"
+    }
+  ],
+  "note": "Public RSS/Atom only, no API keys. News may be older than DATA_AGE_LIMIT. Items without a parseable timestamp are retained but must not be treated as a fresh catalyst."
+}

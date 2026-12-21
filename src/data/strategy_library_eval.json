@@ -1,0 +1,838 @@
+{
+  "generated_at": "2026-12-20T17:23:15-05:00",
+  "note": "Research evaluation of the strategy library. Informational only; plans are still decided by the active rule (volume_breakout_continuation) and gated by Skeptic, Risk and per-order approval.",
+  "active_scan_strategy": "S01_VOLUME_BREAKOUT",
+  "library_size": 12,
+  "signals": [
+    {
+      "id": "SIG-001",
+      "symbol": "crypto:STRK",
+      "market": "crypto",
+      "states": [
+        {
+          "strategy": "S01_VOLUME_BREAKOUT",
+          "name": "Volume Breakout Continuation",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 0.05295,
+          "atr14": 0.008415
+        },
+        {
+          "strategy": "S02_SMA_50_200",
+          "name": "Dual Moving Average Trend (50/200)",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797724800,
+          "last_close": 0.05295,
+          "atr14": 0.008415,
+          "model_entry": 0.0517,
+          "model_entry_time": 1791331200
+        },
+        {
+          "strategy": "S03_TSMOM_12M",
+          "name": "12-Month Time-Series Momentum",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 0.05295,
+          "atr14": 0.008415
+        },
+        {
+          "strategy": "S07_DONCHIAN_20_10",
+          "name": "Donchian Channel Breakout (20/10)",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 0.05295,
+          "atr14": 0.008415,
+          "model_entry": 0.06353,
+          "model_entry_time": 1796515200
+        },
+        {
+          "strategy": "S08_BOLLINGER_BREAKOUT",
+          "name": "Bollinger Band Breakout",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 0.05295,
+          "atr14": 0.008415
+        },
+        {
+          "strategy": "S11_CRYPTO_TREND_ATR",
+          "name": "Crypto Trend + ATR Stop",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797724800,
+          "last_close": 0.05295,
+          "atr14": 0.008415,
+          "model_entry": 0.03841,
+          "model_entry_time": 1797206400
+        }
+      ]
+    },
+    {
+      "id": "SIG-002",
+      "symbol": "crypto:METH",
+      "market": "crypto",
+      "states": [
+        {
+          "strategy": "S01_VOLUME_BREAKOUT",
+          "name": "Volume Breakout Continuation",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 1641.8,
+          "atr14": 87.07142857142857
+        },
+        {
+          "strategy": "S02_SMA_50_200",
+          "name": "Dual Moving Average Trend (50/200)",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 1641.8,
+          "atr14": 87.07142857142857
+        },
+        {
+          "strategy": "S03_TSMOM_12M",
+          "name": "12-Month Time-Series Momentum",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 1641.8,
+          "atr14": 87.07142857142857
+        },
+        {
+          "strategy": "S07_DONCHIAN_20_10",
+          "name": "Donchian Channel Breakout (20/10)",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 1641.8,
+          "atr14": 87.07142857142857
+        },
+        {
+          "strategy": "S08_BOLLINGER_BREAKOUT",
+          "name": "Bollinger Band Breakout",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 1641.8,
+          "atr14": 87.07142857142857
+        },
+        {
+          "strategy": "S11_CRYPTO_TREND_ATR",
+          "name": "Crypto Trend + ATR Stop",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 1641.8,
+          "atr14": 87.07142857142857
+        }
+      ]
+    },
+    {
+      "id": "SIG-003",
+      "symbol": "crypto:ENA",
+      "market": "crypto",
+      "states": [
+        {
+          "strategy": "S01_VOLUME_BREAKOUT",
+          "name": "Volume Breakout Continuation",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 0.1251,
+          "atr14": 0.011428571428571427,
+          "model_entry": 0.1155,
+          "model_entry_time": 1797552000
+        },
+        {
+          "strategy": "S02_SMA_50_200",
+          "name": "Dual Moving Average Trend (50/200)",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 0.1251,
+          "atr14": 0.011428571428571427
+        },
+        {
+          "strategy": "S03_TSMOM_12M",
+          "name": "12-Month Time-Series Momentum",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 0.1251,
+          "atr14": 0.011428571428571427,
+          "model_entry": 0.2647,
+          "model_entry_time": 1790812800
+        },
+        {
+          "strategy": "S07_DONCHIAN_20_10",
+          "name": "Donchian Channel Breakout (20/10)",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 0.1251,
+          "atr14": 0.011428571428571427,
+          "model_entry": 0.1155,
+          "model_entry_time": 1797552000
+        },
+        {
+          "strategy": "S08_BOLLINGER_BREAKOUT",
+          "name": "Bollinger Band Breakout",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 0.1251,
+          "atr14": 0.011428571428571427,
+          "model_entry": 0.1155,
+          "model_entry_time": 1797552000
+        },
+        {
+          "strategy": "S11_CRYPTO_TREND_ATR",
+          "name": "Crypto Trend + ATR Stop",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797724800,
+          "last_close": 0.1251,
+          "atr14": 0.011428571428571427,
+          "model_entry": 0.1333,
+          "model_entry_time": 1797724800
+        }
+      ]
+    },
+    {
+      "id": "SIG-004",
+      "symbol": "crypto:BNB",
+      "market": "crypto",
+      "states": [
+        {
+          "strategy": "S01_VOLUME_BREAKOUT",
+          "name": "Volume Breakout Continuation",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 450.6,
+          "atr14": 17.74857142857143
+        },
+        {
+          "strategy": "S02_SMA_50_200",
+          "name": "Dual Moving Average Trend (50/200)",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 450.6,
+          "atr14": 17.74857142857143
+        },
+        {
+          "strategy": "S03_TSMOM_12M",
+          "name": "12-Month Time-Series Momentum",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 450.6,
+          "atr14": 17.74857142857143
+        },
+        {
+          "strategy": "S07_DONCHIAN_20_10",
+          "name": "Donchian Channel Breakout (20/10)",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 450.6,
+          "atr14": 17.74857142857143
+        },
+        {
+          "strategy": "S08_BOLLINGER_BREAKOUT",
+          "name": "Bollinger Band Breakout",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 450.6,
+          "atr14": 17.74857142857143
+        },
+        {
+          "strategy": "S11_CRYPTO_TREND_ATR",
+          "name": "Crypto Trend + ATR Stop",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797724800,
+          "last_close": 450.6,
+          "atr14": 17.74857142857143
+        }
+      ]
+    },
+    {
+      "id": "SIG-005",
+      "symbol": "crypto:ETH",
+      "market": "crypto",
+      "states": [
+        {
+          "strategy": "S01_VOLUME_BREAKOUT",
+          "name": "Volume Breakout Continuation",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797638400,
+          "last_close": 1563.19,
+          "atr14": 92.90500000000002
+        },
+        {
+          "strategy": "S02_SMA_50_200",
+          "name": "Dual Moving Average Trend (50/200)",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797638400,
+          "last_close": 1563.19,
+          "atr14": 92.90500000000002
+        },
+        {
+          "strategy": "S03_TSMOM_12M",
+          "name": "12-Month Time-Series Momentum",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797638400,
+          "last_close": 1563.19,
+          "atr14": 92.90500000000002
+        },
+        {
+          "strategy": "S07_DONCHIAN_20_10",
+          "name": "Donchian Channel Breakout (20/10)",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797638400,
+          "last_close": 1563.19,
+          "atr14": 92.90500000000002
+        },
+        {
+          "strategy": "S08_BOLLINGER_BREAKOUT",
+          "name": "Bollinger Band Breakout",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797638400,
+          "last_close": 1563.19,
+          "atr14": 92.90500000000002
+        },
+        {
+          "strategy": "S11_CRYPTO_TREND_ATR",
+          "name": "Crypto Trend + ATR Stop",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797638400,
+          "last_close": 1563.19,
+          "atr14": 92.90500000000002
+        }
+      ]
+    },
+    {
+      "id": "SIG-006",
+      "symbol": "QTUP",
+      "market": "us_equities",
+      "states": [
+        {
+          "strategy": "S01_VOLUME_BREAKOUT",
+          "name": "Volume Breakout Continuation",
+          "state": "ENTER_NEXT_OPEN",
+          "in_position_model": false,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797604200,
+          "last_close": 14.260000228881836,
+          "atr14": 0.9314285005841937
+        },
+        {
+          "strategy": "S02_SMA_50_200",
+          "status": "insufficient_history",
+          "bars": 135,
+          "needed": 202
+        },
+        {
+          "strategy": "S03_TSMOM_12M",
+          "status": "insufficient_history",
+          "bars": 135,
+          "needed": 255
+        },
+        {
+          "strategy": "S05_RSI2_MEAN_REVERSION",
+          "status": "insufficient_history",
+          "bars": 135,
+          "needed": 202
+        },
+        {
+          "strategy": "S06_PULLBACK_3DAY",
+          "status": "insufficient_history",
+          "bars": 135,
+          "needed": 202
+        },
+        {
+          "strategy": "S07_DONCHIAN_20_10",
+          "name": "Donchian Channel Breakout (20/10)",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797604200,
+          "last_close": 14.260000228881836,
+          "atr14": 0.9314285005841937,
+          "model_entry": 11.789999961853027,
+          "model_entry_time": 1796394600
+        },
+        {
+          "strategy": "S08_BOLLINGER_BREAKOUT",
+          "name": "Bollinger Band Breakout",
+          "state": "ENTER_NEXT_OPEN",
+          "in_position_model": false,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797604200,
+          "last_close": 14.260000228881836,
+          "atr14": 0.9314285005841937
+        },
+        {
+          "strategy": "S09_BOLLINGER_MEAN_REVERSION",
+          "status": "insufficient_history",
+          "bars": 135,
+          "needed": 202
+        }
+      ]
+    },
+    {
+      "id": "SIG-007",
+      "symbol": "AVGO",
+      "market": "us_equities",
+      "states": [
+        {
+          "strategy": "S01_VOLUME_BREAKOUT",
+          "name": "Volume Breakout Continuation",
+          "state": "ENTER_NEXT_OPEN",
+          "in_position_model": false,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797604200,
+          "last_close": 391.04998779296875,
+          "atr14": 18.34643336704799
+        },
+        {
+          "strategy": "S02_SMA_50_200",
+          "name": "Dual Moving Average Trend (50/200)",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 391.04998779296875,
+          "atr14": 18.34643336704799
+        },
+        {
+          "strategy": "S03_TSMOM_12M",
+          "name": "12-Month Time-Series Momentum",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 391.04998779296875,
+          "atr14": 18.34643336704799
+        },
+        {
+          "strategy": "S05_RSI2_MEAN_REVERSION",
+          "name": "RSI(2) Short-Term Mean Reversion",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 391.04998779296875,
+          "atr14": 18.34643336704799
+        },
+        {
+          "strategy": "S06_PULLBACK_3DAY",
+          "name": "3-Day Pullback in Uptrend",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 391.04998779296875,
+          "atr14": 18.34643336704799
+        },
+        {
+          "strategy": "S07_DONCHIAN_20_10",
+          "name": "Donchian Channel Breakout (20/10)",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797604200,
+          "last_close": 391.04998779296875,
+          "atr14": 18.34643336704799,
+          "model_entry": 356.5400085449219,
+          "model_entry_time": 1794580200
+        },
+        {
+          "strategy": "S08_BOLLINGER_BREAKOUT",
+          "name": "Bollinger Band Breakout",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797604200,
+          "last_close": 391.04998779296875,
+          "atr14": 18.34643336704799,
+          "model_entry": 385.5899963378906,
+          "model_entry_time": 1797604200
+        },
+        {
+          "strategy": "S09_BOLLINGER_MEAN_REVERSION",
+          "name": "Bollinger Band Mean Reversion",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 391.04998779296875,
+          "atr14": 18.34643336704799
+        }
+      ]
+    },
+    {
+      "id": "SIG-008",
+      "symbol": "AAPL",
+      "market": "us_equities",
+      "states": [
+        {
+          "strategy": "S01_VOLUME_BREAKOUT",
+          "name": "Volume Breakout Continuation",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 337.760009765625,
+          "atr14": 6.771429879324777
+        },
+        {
+          "strategy": "S02_SMA_50_200",
+          "name": "Dual Moving Average Trend (50/200)",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797604200,
+          "last_close": 337.760009765625,
+          "atr14": 6.771429879324777,
+          "model_entry": 237.17999267578125,
+          "model_entry_time": 1758029400
+        },
+        {
+          "strategy": "S03_TSMOM_12M",
+          "name": "12-Month Time-Series Momentum",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 337.760009765625,
+          "atr14": 6.771429879324777,
+          "model_entry": 229.25,
+          "model_entry_time": 1756819800
+        },
+        {
+          "strategy": "S05_RSI2_MEAN_REVERSION",
+          "name": "RSI(2) Short-Term Mean Reversion",
+          "state": "EXIT_NEXT_OPEN",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 337.760009765625,
+          "atr14": 6.771429879324777,
+          "model_entry": 341.4200134277344,
+          "model_entry_time": 1796999400
+        },
+        {
+          "strategy": "S06_PULLBACK_3DAY",
+          "name": "3-Day Pullback in Uptrend",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 337.760009765625,
+          "atr14": 6.771429879324777,
+          "model_entry": 339.7300109863281,
+          "model_entry_time": 1797258600
+        },
+        {
+          "strategy": "S07_DONCHIAN_20_10",
+          "name": "Donchian Channel Breakout (20/10)",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 337.760009765625,
+          "atr14": 6.771429879324777
+        },
+        {
+          "strategy": "S08_BOLLINGER_BREAKOUT",
+          "name": "Bollinger Band Breakout",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 337.760009765625,
+          "atr14": 6.771429879324777
+        },
+        {
+          "strategy": "S09_BOLLINGER_MEAN_REVERSION",
+          "name": "Bollinger Band Mean Reversion",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 337.760009765625,
+          "atr14": 6.771429879324777,
+          "model_entry": 341.4200134277344,
+          "model_entry_time": 1796999400
+        }
+      ]
+    },
+    {
+      "id": "SIG-009",
+      "symbol": "WMT",
+      "market": "us_equities",
+      "states": [
+        {
+          "strategy": "S01_VOLUME_BREAKOUT",
+          "name": "Volume Breakout Continuation",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 121.77999877929688,
+          "atr14": 2.4428563799176897
+        },
+        {
+          "strategy": "S02_SMA_50_200",
+          "name": "Dual Moving Average Trend (50/200)",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797604200,
+          "last_close": 121.77999877929688,
+          "atr14": 2.4428563799176897,
+          "model_entry": 127.1500015258789,
+          "model_entry_time": 1796221800
+        },
+        {
+          "strategy": "S03_TSMOM_12M",
+          "name": "12-Month Time-Series Momentum",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 121.77999877929688,
+          "atr14": 2.4428563799176897,
+          "model_entry": 48.73666763305664,
+          "model_entry_time": 1685626200
+        },
+        {
+          "strategy": "S05_RSI2_MEAN_REVERSION",
+          "name": "RSI(2) Short-Term Mean Reversion",
+          "state": "EXIT_NEXT_OPEN",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 121.77999877929688,
+          "atr14": 2.4428563799176897,
+          "model_entry": 124.80999755859375,
+          "model_entry_time": 1796999400
+        },
+        {
+          "strategy": "S06_PULLBACK_3DAY",
+          "name": "3-Day Pullback in Uptrend",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 121.77999877929688,
+          "atr14": 2.4428563799176897,
+          "model_entry": 125.19999694824219,
+          "model_entry_time": 1796308200
+        },
+        {
+          "strategy": "S07_DONCHIAN_20_10",
+          "name": "Donchian Channel Breakout (20/10)",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 121.77999877929688,
+          "atr14": 2.4428563799176897
+        },
+        {
+          "strategy": "S08_BOLLINGER_BREAKOUT",
+          "name": "Bollinger Band Breakout",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 121.77999877929688,
+          "atr14": 2.4428563799176897
+        },
+        {
+          "strategy": "S09_BOLLINGER_MEAN_REVERSION",
+          "name": "Bollinger Band Mean Reversion",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 121.77999877929688,
+          "atr14": 2.4428563799176897,
+          "model_entry": 119.05999755859375,
+          "model_entry_time": 1797431400
+        }
+      ]
+    },
+    {
+      "id": "SIG-010",
+      "symbol": "COST",
+      "market": "us_equities",
+      "states": [
+        {
+          "strategy": "S01_VOLUME_BREAKOUT",
+          "name": "Volume Breakout Continuation",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 1041.02001953125,
+          "atr14": 19.618565150669642
+        },
+        {
+          "strategy": "S02_SMA_50_200",
+          "name": "Dual Moving Average Trend (50/200)",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": true,
+          "last_bar_time": 1797604200,
+          "last_close": 1041.02001953125,
+          "atr14": 19.618565150669642,
+          "model_entry": 1089.5,
+          "model_entry_time": 1795098600
+        },
+        {
+          "strategy": "S03_TSMOM_12M",
+          "name": "12-Month Time-Series Momentum",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 1041.02001953125,
+          "atr14": 19.618565150669642,
+          "model_entry": 1015.8699951171875,
+          "model_entry_time": 1793629800
+        },
+        {
+          "strategy": "S05_RSI2_MEAN_REVERSION",
+          "name": "RSI(2) Short-Term Mean Reversion",
+          "state": "EXIT_NEXT_OPEN",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 1041.02001953125,
+          "atr14": 19.618565150669642,
+          "model_entry": 1085.47998046875,
+          "model_entry_time": 1796826600
+        },
+        {
+          "strategy": "S06_PULLBACK_3DAY",
+          "name": "3-Day Pullback in Uptrend",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 1041.02001953125,
+          "atr14": 19.618565150669642,
+          "model_entry": 1102.0400390625,
+          "model_entry_time": 1795185000
+        },
+        {
+          "strategy": "S07_DONCHIAN_20_10",
+          "name": "Donchian Channel Breakout (20/10)",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 1041.02001953125,
+          "atr14": 19.618565150669642
+        },
+        {
+          "strategy": "S08_BOLLINGER_BREAKOUT",
+          "name": "Bollinger Band Breakout",
+          "state": "FLAT",
+          "in_position_model": false,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 1041.02001953125,
+          "atr14": 19.618565150669642
+        },
+        {
+          "strategy": "S09_BOLLINGER_MEAN_REVERSION",
+          "name": "Bollinger Band Mean Reversion",
+          "state": "HOLD_LONG",
+          "in_position_model": true,
+          "entry_signal_latest_close": false,
+          "last_bar_time": 1797604200,
+          "last_close": 1041.02001953125,
+          "atr14": 19.618565150669642,
+          "model_entry": 1069.43994140625,
+          "model_entry_time": 1796999400
+        }
+      ]
+    }
+  ],
+  "portfolio": {
+    "S04_DUAL_MOMENTUM_ETF": {
+      "strategy": "S04_DUAL_MOMENTUM_ETF",
+      "name": "Dual Momentum ETF Rotation (US)",
+      "decision_date": "2026-11-30",
+      "target_holdings": {
+        "IWM": 1.0
+      }
+    },
+    "S04B_DUAL_MOMENTUM_GLOBAL": {
+      "strategy": "S04B_DUAL_MOMENTUM_GLOBAL",
+      "name": "Dual Momentum ETF Rotation (US + International)",
+      "decision_date": "2026-11-30",
+      "target_holdings": {
+        "IWM": 1.0
+      }
+    },
+    "S10_RS_LEADERS": {
+      "strategy": "S10_RS_LEADERS",
+      "name": "Relative Strength Leader Momentum",
+      "decision_date": "2026-12-11",
+      "target_holdings": {
+        "LLY": 0.3333333333333333,
+        "PDD": 0.3333333333333333,
+        "COST": 0.3333333333333333
+      }
+    }
+  }
+}
