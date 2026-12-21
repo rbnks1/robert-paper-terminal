@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from "react"
 
 import { Badge } from "@/components/ui/badge"
-import { alpacaVenue, config, deskBudget, state } from "@/lib/desk"
+import { alpacaVenue, config, deskBudget, state, tradingHoursLabel } from "@/lib/desk"
 import { formatEt, formatUsd, nowEtLabel } from "@/lib/format"
 
 export function StatusBar() {
@@ -14,7 +14,6 @@ export function StatusBar() {
 
   const paper = config.account.mode === "paper" && config.account.live_trading_enabled === false
   const killActive = state.kill_switch.active
-  const scanner = config.paper_trading.scanner_routine
 
   return (
     <header className="border-b border-[#1c2533] bg-[#0a0e16]">
@@ -38,7 +37,7 @@ export function StatusBar() {
           <StatusChip label="Desk budget" value={formatUsd(deskBudget)} testId="desk-budget" />
           <StatusChip label="Alpaca Paper" value={alpacaVenue?.status ?? "Venue record missing"} testId="alpaca-status" />
           <StatusChip label="Kill switch" value={killActive ? "ACTIVE" : "Inactive"} testId="kill-switch" />
-          <StatusChip label="Scanner" value={scanner.startsWith("paused") ? "paused" : scanner} testId="scanner-state" />
+          <StatusChip label="NYSE hours" value={tradingHoursLabel} testId="trading-hours" />
           <StatusChip label="Desk state" value={formatEt(state.updated_at)} testId="state-timestamp" />
           <StatusChip label="Terminal clock" value={clock} testId="terminal-clock" />
         </div>
@@ -51,7 +50,7 @@ function StatusChip({ label, value, testId }: { label: string; value: string; ic
   return (
     <div className="border border-[#1c2533] bg-[#111622] px-2 py-1" data-testid={testId}>
       <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-[#6b7280]">{label}</p>
-      <p className="mt-0.5 truncate font-mono text-[11px] leading-4 text-[#e8edf5]">{value}</p>
+      <p className="mt-0.5 font-mono text-[11px] leading-4 text-[#e8edf5]">{value}</p>
     </div>
   )
 }

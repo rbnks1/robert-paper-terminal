@@ -1,5 +1,5 @@
 {
-  "_readme": "Operator risk limits were supplied by Robert Broccoli in chat on 2026-11-29. ACCOUNT_EQUITY was set to 300 USD and the complete setup was approved in chat on 2026-11-29 22:54 ET. That approval is for setup only: live orders still need per-order approval in chat, and no venue is connected. EXECUTOR only writes pending-approval tickets and never sends an order. No simulated or paper fills. 2026-12-20: Robert switched the desk to a $5,000 paper account with Alpaca Paper Trading as the paper venue (connected via REST API 2026-12-20). Percentage risk limits are unchanged. live_trading_enabled stays false and every order still needs per-order approval. 2026-12-20: Alpaca Paper connected via REST API (https://paper-api.alpaca.markets/v2) using Robert's Vault API keys; GET /v2/account verified HTTP 200 on 2026-12-20: status ACTIVE, crypto_status ACTIVE (stocks + crypto), Alpaca paper equity $100,000 (Alpaca default paper balance). The desk budget stays Robert's $5,000. Connection is read-only from the desk: no paper or live order has been placed, previewed or sent.",
+  "_readme": "Operator risk limits were supplied by Robert Broccoli in chat on 2026-11-29. On 2026-12-21 01:14 ET Robert set the desk to a 100000 USD Alpaca PAPER budget and NYSE regular trading hours for new trades in all markets. Live trading is off, every order still needs per-order approval in chat, and EXECUTOR only writes pending-approval tickets and never sends an order. No simulated or paper fills.",
   "operator_limits": {
     "MARKETS": {
       "scope": "all",
@@ -23,12 +23,8 @@
     "MAX_DRAWDOWN_PCT": 10,
     "DATA_AGE_LIMIT": "PT5M",
     "TRADING_HOURS": {
-      "desk": "24/7",
-      "crypto": {
-        "mode": "24/7"
-      },
-      "us_equities": {
-        "mode": "regular_session_only",
+      "desk": {
+        "mode": "nyse_regular_hours",
         "tz": "America/New_York",
         "start": "09:30",
         "end": "16:00",
@@ -39,21 +35,63 @@
           "Thu",
           "Fri"
         ],
-        "note": "Desk hours are 24/7, but US stocks and ETFs may only be traded during the NYSE/Nasdaq regular session."
-      }
+        "closed_weekends": true,
+        "closed_nyse_holidays": true,
+        "no_new_trades_outside_nyse_hours": true,
+        "note": "Robert's rule (2026-12-21): only open new trades 09:30-16:00 ET, NYSE regular hours, Mon-Fri, closed weekends and NYSE holidays, across ALL markets including crypto."
+      },
+      "crypto": {
+        "mode": "nyse_regular_hours",
+        "tz": "America/New_York",
+        "start": "09:30",
+        "end": "16:00",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "closed_weekends": true,
+        "closed_nyse_holidays": true,
+        "no_new_trades_outside_nyse_hours": true,
+        "note": "Crypto follows NYSE regular hours for new trades under Robert's 2026-12-21 rule (no longer 24/7)."
+      },
+      "us_equities": {
+        "mode": "nyse_regular_hours",
+        "tz": "America/New_York",
+        "start": "09:30",
+        "end": "16:00",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "closed_weekends": true,
+        "closed_nyse_holidays": true,
+        "no_new_trades_outside_nyse_hours": true,
+        "note": "US stocks and ETFs: NYSE regular session only."
+      },
+      "no_new_trades_outside_nyse_hours": true,
+      "enforced_by": "scripts/market_hours.py via desk_lib.session_allowed, scripts/risk.py, scripts/executor.py",
+      "early_closes_note": "Half-day early closes are not modeled; they count as open until 16:00 ET unless Robert says otherwise."
     }
   },
   "operator_limits_source": {
     "provided_by": "Robert Broccoli",
     "date": "2026-11-29",
     "timezone": "America/New_York",
-    "note": "Limits supplied by Robert in chat on 2026-11-29. 'All' markets is interpreted as major crypto (BTC, ETH, SOL), top 20 crypto by volume, and US stocks and ETFs. Trading hours 24/7 means crypto anytime; US stocks and ETFs remain tradable only during their actual market session. Mode is LIVE, with operator approval required per order.",
+    "note": "Limits supplied by Robert in chat on 2026-11-29. 'All' markets is interpreted as major crypto (BTC, ETH, SOL), top 20 crypto by volume, and US stocks and ETFs. Trading hours 24/7 means crypto anytime; US stocks and ETFs remain tradable only during their actual market session. Mode is LIVE, with operator approval required per order. Updated 2026-12-21: Robert set the budget to 100000 USD Alpaca PAPER and restricted new trades to NYSE regular hours (09:30-16:00 ET, Mon-Fri, closed weekends and NYSE holidays) for all markets including crypto.",
     "account_equity": {
-      "value": 300,
+      "value": 100000,
       "currency": "USD",
+      "mode": "paper",
+      "venue": "alpaca",
       "provided_by": "Robert Broccoli",
-      "date": "2026-11-29",
-      "time_et": "2026-11-29 22:54 ET"
+      "date": "2026-12-21",
+      "time_et": "2026-12-21 01:14 ET"
     },
     "setup_approval": {
       "approved": true,
@@ -68,8 +106,8 @@
     }
   },
   "account": {
-    "equity": 5000,
-    "ACCOUNT_EQUITY": 5000,
+    "equity": 100000,
+    "ACCOUNT_EQUITY": 100000,
     "currency": "USD",
     "daily_pnl": null,
     "daily_pnl_pct": null,
@@ -84,28 +122,38 @@
     "monitoring_enabled": true,
     "simulate_trades": false,
     "paper_fills": false,
-    "_comment": "ACCOUNT_EQUITY = 5000 USD paper account, set from Robert's instruction on 2026-12-20 (previously 300 USD, set 2026-11-29 22:54 ET). Mode is paper. live_trading_enabled stays false. Per-order approval stays required. paper_fills stays false: EXECUTOR only prepares unsent tickets, and any paper order on Alpaca still needs Robert's approval for that specific order.",
+    "_comment": "ACCOUNT_EQUITY = 100000 USD, Alpaca PAPER budget set by Robert Broccoli on 2026-12-21 01:14 ET (previously 300 USD live setup on 2026-11-29 and 5000 USD paper on 2026-12-20). Paper mode only: live_trading_enabled stays false, per-order approval required, no simulated or paper fills. Alpaca Paper is connected READ-ONLY via scripts/alpaca_paper.py. EXECUTOR only writes pending-approval tickets and never sends an order.",
     "setup_approved_at": "2026-11-29T22:54:00-05:00",
     "setup_approved_by": "Robert Broccoli",
     "setup_approval_scope": "complete setup only; does not authorize any live order",
+    "paper_venue": "alpaca",
     "account_equity_history": [
       {
         "value": 300,
         "currency": "USD",
         "mode": "live",
-        "set_et": "2026-11-29 22:54 ET",
-        "by": "Robert Broccoli"
+        "date": "2026-11-29",
+        "time_et": "2026-11-29 22:54 ET",
+        "set_by": "Robert Broccoli"
       },
       {
         "value": 5000,
         "currency": "USD",
         "mode": "paper",
-        "set_et": "2026-12-20",
-        "by": "Robert Broccoli",
-        "instruction": "Connect it to alpaca, give it $5000 ... paper trading first"
+        "venue": "alpaca",
+        "date": "2026-12-20",
+        "set_by": "Robert Broccoli"
+      },
+      {
+        "value": 100000,
+        "currency": "USD",
+        "mode": "paper",
+        "venue": "alpaca",
+        "date": "2026-12-21",
+        "time_et": "2026-12-21 01:14 ET",
+        "set_by": "Robert Broccoli"
       }
-    ],
-    "paper_venue": "alpaca"
+    ]
   },
   "execution_venues": [
     {
@@ -130,27 +178,9 @@
       "asset_classes": [
         "us_equities"
       ],
-      "status": "paper connected (REST API, read-only)",
-      "note": "Alpaca Paper connected via REST API https://paper-api.alpaca.markets/v2, verified 2026-12-20. Alpaca paper account status ACTIVE (stocks + crypto). Alpaca paper equity $100,000; desk budget $5,000. Live Alpaca is not connected. No paper or live order has been placed.",
-      "paper_trading": {
-        "chosen": true,
-        "account_usd": 5000,
-        "status": "connected",
-        "connection": "REST API",
-        "base_url": "https://paper-api.alpaca.markets/v2",
-        "verified": "2026-12-20",
-        "account_status": "ACTIVE",
-        "crypto_status": "ACTIVE",
-        "asset_classes": [
-          "stocks",
-          "ETFs",
-          "crypto"
-        ],
-        "alpaca_paper_equity_usd": 100000,
-        "desk_budget_usd": 5000,
-        "access": "read-only from desk (scripts/alpaca_paper.py); credentials in Vault env vars, never stored in files",
-        "orders_placed": 0
-      }
+      "status": "paper connected (read-only)",
+      "paper_base_url": "https://paper-api.alpaca.markets/v2",
+      "access": "read-only: GET /account, /positions, /orders, /clock via scripts/alpaca_paper.py; no order submission"
     },
     {
       "name": "Robinhood",
@@ -425,7 +455,7 @@
     "taker_fee_pct": 0.8,
     "taker_fee_source": "https://www.kraken.com/pro/fees (Kraken Pro Tier 1, $0+ 30-day spot volume): spot taker 0.80%",
     "direction": "long",
-    "leverage": "none — spot only",
+    "leverage": "none \u2014 spot only",
     "min_resolved_trades_to_trust_edge": 10
   },
   "news_sources": {
@@ -441,30 +471,13 @@
       },
       {
         "id": "yahoo_finance",
-        "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT,FXI,MCHI,KWEB,EWJ,DXJ,EFA,EEM,VEA,VWO,BABA,PDD,JD,SONY,TM,TSM,QTUM,QTUP,WQTM,QC,XQBT,CHPX&region=US&lang=en-US"
+        "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT&region=US&lang=en-US"
       },
       {
         "id": "sec_edgar",
         "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom"
       }
     ]
-  },
-  "paper_trading": {
-    "enabled_for": "paper only",
-    "venue": "alpaca",
-    "venue_name": "Alpaca Paper Trading",
-    "account_usd": 5000,
-    "connection_status": "connected via REST API (verified 2026-12-20)",
-    "scanner_routine": "paused (resume only when Robert says so)",
-    "set_by": "Robert Broccoli",
-    "set_date": "2026-12-20",
-    "note": "Paper trading only. No live orders, no previews of live orders, no money moved. Every order still needs Robert's per-order approval in chat. 2026-12-20: Alpaca Paper connected via REST API (https://paper-api.alpaca.markets/v2) using Robert's Vault API keys; GET /v2/account verified HTTP 200 on 2026-12-20: status ACTIVE, crypto_status ACTIVE (stocks + crypto), Alpaca paper equity $100,000 (Alpaca default paper balance). The desk budget stays Robert's $5,000. Connection is read-only from the desk: no paper or live order has been placed, previewed or sent.",
-    "connection": "REST API",
-    "base_url": "https://paper-api.alpaca.markets/v2",
-    "verified": "2026-12-20",
-    "alpaca_account_status": "ACTIVE (stocks + crypto)",
-    "alpaca_paper_equity_usd": 100000,
-    "desk_budget_usd": 5000
   },
   "strategies_library": {
     "_comment": "Catalog of documented strategies (see STRATEGY.md and strategies/). Research catalog only: it does not change the active scanning rule, risk limits, paper mode, or per-order approval. No strategy here may place or preview an order.",

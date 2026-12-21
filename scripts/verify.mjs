@@ -89,10 +89,15 @@ async function main() {
   if (!viewOnly.includes("VIEW-ONLY")) throw new Error("View-only indicator missing")
 
   const budget = await desktop.getByTestId("desk-budget").innerText()
-  if (!budget.includes("$5,000")) throw new Error(`Desk budget mismatch: ${budget}`)
+  if (!budget.includes("$100,000")) throw new Error(`Desk budget mismatch: ${budget}`)
+
+  const hours = await desktop.getByTestId("trading-hours").innerText()
+  if (!hours.includes("9:30 AM") || !hours.includes("4:00 PM") || !hours.includes("NYSE holidays")) {
+    throw new Error(`Trading hours mismatch: ${hours}`)
+  }
 
   const deskText = await desktop.locator("body").innerText()
-  for (const needle of ["5%", "$250", "25%", "$1,250", "2%", "$100", "10%", "$500", "0 open positions", "0 paper fills"]) {
+  for (const needle of ["5%", "$5,000", "25%", "$25,000", "2%", "$2,000", "10%", "$10,000", "0 open positions", "0 paper fills"]) {
     if (!deskText.includes(needle)) throw new Error(`DESK missing ${needle}`)
   }
 
@@ -211,7 +216,7 @@ async function main() {
         paper,
         strategies: 32,
         symbols: 71,
-        budget: "$5,000",
+        budget: "$100,000",
         screenshots: [
           "terminal-desktop-desk.png",
           "terminal-desktop-heat.png",

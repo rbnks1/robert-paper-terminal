@@ -52,6 +52,18 @@ export const maxExposureUsd = (deskBudget * config.operator_limits.MAX_EXPOSURE_
 export const dailyLossUsd = (deskBudget * config.operator_limits.DAILY_LOSS_LIMIT.pct_of_account) / 100
 export const maxDrawdownUsd = (deskBudget * config.operator_limits.MAX_DRAWDOWN_PCT) / 100
 
+const deskHours = config.operator_limits.TRADING_HOURS.desk
+
+function clockLabel(hhmm: string): string {
+  const [hourText, minuteText = "00"] = hhmm.split(":")
+  const hour = Number(hourText)
+  const suffix = hour >= 12 ? "PM" : "AM"
+  const hour12 = hour % 12 === 0 ? 12 : hour % 12
+  return `${hour12}:${minuteText} ${suffix}`
+}
+
+export const tradingHoursLabel = `${clockLabel(deskHours.start)}–${clockLabel(deskHours.end)} ET · Mon–Fri · closed weekends and NYSE holidays`
+
 export const alpacaVenue = config.execution_venues.find((venue) => venue.id === "alpaca")
 
 function parseDeskJson(raw: string): unknown {

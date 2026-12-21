@@ -1,5 +1,6 @@
 import docsJson from "@/data/strategies_docs.json"
-import { notes } from "@/lib/desk"
+import { deskBudget, maxPositionUsd, notes } from "@/lib/desk"
+import { formatUsd } from "@/lib/format"
 import type { StrategySpec } from "@/lib/types"
 
 const docs = docsJson as Record<string, string>
@@ -36,7 +37,7 @@ function sizingFrom(markdown: string): string {
   if (fromDoc) return fromDoc
   const match = notes.strategy.match(/## Size\n+([\s\S]*?)(?:\n## |\n*$)/)
   if (match) return match[1].trim()
-  return "At most the operator cap: 5% of ACCOUNT_EQUITY. On the current $5,000 paper account that is $250. Risk must still enforce venue minimums and may only reduce or block."
+  return `At most the operator cap: 5% of ACCOUNT_EQUITY. On the current ${formatUsd(deskBudget)} paper account that is ${formatUsd(maxPositionUsd)}. Risk must still enforce venue minimums and may only reduce or block.`
 }
 
 function section(markdown: string, heading: string): string {

@@ -32,11 +32,11 @@ Target = entry + **2R**, where R = entry − stop. No scale-in. Flatten if the s
 
 ## Size
 
-At most the operator cap: **5% of ACCOUNT_EQUITY**. On the current $5,000 paper account that is **$250** (it was $15 on the earlier $300 account). Risk must still enforce venue minimums and may only reduce or block.
+At most the operator cap: **5% of ACCOUNT_EQUITY**. On the current $100,000 Alpaca Paper account that is **$5,000** (it was $250 on the earlier $5,000 paper account and $15 on the $300 account). Risk must still enforce venue minimums and may only reduce or block.
 
 ## Costs
 
-- Kraken Pro **Tier 1** (account volume $0; comparison fee, also used for the $5,000 paper account): **0.80% taker** each way, sourced from [kraken.com/pro/fees](https://www.kraken.com/pro/fees) and [Kraken's fee-tier article](https://support.kraken.com/articles/cross-platform-fee-tier-changes).
+- Kraken Pro **Tier 1** (account volume $0; comparison fee, also used for the $100,000 paper account): **0.80% taker** each way, sourced from [kraken.com/pro/fees](https://www.kraken.com/pro/fees) and [Kraken's fee-tier article](https://support.kraken.com/articles/cross-platform-fee-tier-changes).
 - Live slippage estimate: half the public bid/ask snapshot, each way. Depth is not verified.
 - Backtest: next-bar **open** after a signal close; same-bar stop and target counts as a **stop** (conservative). Fees as above. Historical bid/ask is **not** in OHLC, so live spread is an extra cost not fully in the backtest.
 
@@ -50,7 +50,7 @@ Not news-driven (news is context only). Not a short, margin, or derivatives stra
 
 ## Multi-strategy library (added 2026-12-20 at Robert's request)
 
-The library holds **32 strategies**: 12 daily/swing/rotation strategies and 20 day-trading strategies. All are long-only spot, no leverage, and Robert's limits apply unchanged (5% position = $250, 25% exposure = $1,250, 2% daily loss = $100, 10% drawdown = $500). Code: scripts/strategy_library.py (daily) and scripts/daytrade_library.py (intraday). Catalog: config.json, strategies_library. Specs: strategies/. Backtests: desk/backtests.md.
+The library holds **32 strategies**: 12 daily/swing/rotation strategies and 20 day-trading strategies. All are long-only spot, no leverage, and Robert's limits apply unchanged (5% position = $5,000, 25% exposure = $25,000, 2% daily loss = $2,000, 10% drawdown = $10,000) on the $100,000 Alpaca Paper desk. New trades follow NYSE regular hours, 9:30 AM–4:00 PM ET, Mon–Fri, closed weekends and NYSE holidays. Code: scripts/strategy_library.py (daily) and scripts/daytrade_library.py (intraday). Catalog: config.json, strategies_library. Specs: strategies/. Backtests: desk/backtests.md.
 
 Analyst evaluates the daily library on the latest saved bars and writes desk/raw/strategy_library_eval.json. That output is informational only: it does not change plan status and never bypasses Skeptic, Risk or per-order approval.
 

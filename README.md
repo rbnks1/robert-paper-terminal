@@ -2,9 +2,9 @@
 
 **Live demo:** https://robert-paper-terminal.pages.dev/
 
-Strictly **PAPER / VIEW-ONLY** Bloomberg Terminal x TradingView web workstation for Robert's $5,000 Alpaca Paper six-agent trading desk (zero order execution).
+Strictly **PAPER / VIEW-ONLY** Bloomberg Terminal x TradingView web workstation for Robert's $100,000 Alpaca Paper six-agent trading desk (zero order execution).
 
-View-only institutional terminal for Robert Broccoli's $5,000 Alpaca Paper six-agent desk.
+View-only institutional terminal for Robert Broccoli's $100,000 Alpaca Paper six-agent desk. Risk caps are 5% / $5,000 max position, 25% / $25,000 max exposure, 2% / $2,000 daily loss, and 10% / $10,000 max drawdown. New trades follow NYSE regular hours, 9:30 AM–4:00 PM ET, Monday–Friday, and the desk is closed on weekends and NYSE holidays.
 
 This app does not place, preview, or send orders. It has no buy/sell controls, no kill-switch toggle, and no live-trading toggle.
 
@@ -30,7 +30,6 @@ The backtest JSON keeps the source token `Infinity` for profit factor when a sle
 
 ```bash
 npm install
-npm run dev
 npm run build
 npm run preview
 ```

@@ -108,6 +108,10 @@ export function NewsDesk({ compact = false }: { compact?: boolean }) {
 
       {!compact && tab === "analysis" ? (
         <div className="max-h-[70vh] overflow-auto p-3" data-testid="intel-analysis-body">
+          <p className="mb-2 text-[11px] leading-4 text-[#8b97a8]">
+            analysis.md is the prior desk review and still quotes the $5,000 figures from that run. Current capital and
+            caps are read from config.json.
+          </p>
           <MarkdownView source={analysisMd} />
         </div>
       ) : null}
@@ -118,6 +122,10 @@ export function NewsDesk({ compact = false }: { compact?: boolean }) {
       ) : null}
       {!compact && tab === "risk" ? (
         <div className="max-h-[70vh] overflow-auto p-3" data-testid="intel-risk-body">
+          <p className="mb-2 text-[11px] leading-4 text-[#8b97a8]">
+            risk.md is the prior desk review and still quotes the $5,000 figures from that run. Current capital and caps
+            are read from config.json.
+          </p>
           <MarkdownView source={riskMd} />
         </div>
       ) : null}

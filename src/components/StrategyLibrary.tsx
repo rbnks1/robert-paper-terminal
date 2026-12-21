@@ -7,9 +7,19 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
-import { backtests, categoryOf, config, primaryRow, rowsForStrategy, strategies } from "@/lib/desk"
+import {
+  backtests,
+  categoryOf,
+  config,
+  deskBudget,
+  maxExposureUsd,
+  maxPositionUsd,
+  primaryRow,
+  rowsForStrategy,
+  strategies,
+} from "@/lib/desk"
 import { strategyCoveredByEval, strategyEval, todayForStrategy, todaySignalCount } from "@/lib/eval"
-import { formatEt, formatNumber, formatPct, formatUnixEt, verdictTone } from "@/lib/format"
+import { formatEt, formatNumber, formatPct, formatUnixEt, formatUsd, verdictTone } from "@/lib/format"
 import { strategyDoc } from "@/lib/strategyDocs"
 import type { BacktestRow, StrategySpec } from "@/lib/types"
 
@@ -180,8 +190,9 @@ function StrategyExpanded({ strategy }: { strategy: StrategySpec }) {
         </div>
         {primary ? (
           <p className="mt-3 text-[12px] leading-5 text-[#a1a1a6]">
-            Verdict: {primary.verdict}. Total return is for a fully invested sleeve. On the $5,000 paper account each position is
-            capped at 5% ($250) and total exposure at 25% ($1,250).
+            Verdict: {primary.verdict}. Total return is for a fully invested sleeve. On the {formatUsd(deskBudget)} paper
+            account each position is capped at {config.operator_limits.MAX_POSITION_PCT}% ({formatUsd(maxPositionUsd)}) and
+            total exposure at {config.operator_limits.MAX_EXPOSURE_PCT}% ({formatUsd(maxExposureUsd)}).
           </p>
         ) : null}
         {excluded.length > 0 ? (

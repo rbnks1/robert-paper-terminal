@@ -11,8 +11,8 @@ Generated 2026-12-20 16:47:50 ET. Research only. **The active scanning rule (vol
 - Intraday strategies: Yahoo Finance 15m bars (5m for the 15-minute ORB), including pre/post market; US regular session only, flat at the session close; crypto uses UTC days. US sample 2026-09-25 to 2026-12-18 (60 sessions); crypto sample 2026-10-22 to 2026-12-20.
 - Split: first 70% of the period is in-sample, last 30% out-of-sample. Rules were pre-specified, not fitted.
 - Verdict: PASS = at least 30 trades (10 for rotations), positive average net per trade, positive total return, profit factor > 1, and positive out-of-sample return. WEAK = positive overall but negative out-of-sample. FAIL otherwise.
-- Total return is for a fully invested sleeve. On the $5,000 paper account each position is capped at 5% ($250) and total exposure at 25% ($1,250), so account-level effects are much smaller than the sleeve figures.
-- **Pattern Day Trader (PDT) caveat:** in a US margin account under $25,000, FINRA limits day trades to 3 per rolling 5 business days. The $5,000 account is below that, so intraday strategies would be restricted unless run in a cash account (subject to settlement). Intraday strategies stay research-only.
+- Total return is for a fully invested sleeve. On the $100,000 Alpaca Paper account each position is capped at 5% ($5,000) and total exposure at 25% ($25,000), so account-level effects are much smaller than the sleeve figures.
+- **Pattern Day Trader (PDT) caveat:** in a US margin account under $25,000, FINRA limits day trades to 3 per rolling 5 business days. The $100,000 paper account is above that threshold. Intraday strategies stay research-only.
 
 ## Daily / swing / rotation strategies — US stocks and ETFs (ranked by total return)
 

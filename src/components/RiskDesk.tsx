@@ -10,6 +10,7 @@ import {
   maxPositionUsd,
   pipeline,
   state,
+  tradingHoursLabel,
 } from "@/lib/desk"
 import { receipts, riskMd } from "@/lib/deskIntel"
 import { formatEt, formatUsd } from "@/lib/format"
@@ -24,7 +25,7 @@ const caps = [
 
 export function RiskDesk({ compact = false }: { compact?: boolean }) {
   const latest = receipts[receipts.length - 1]
-  const paperTrading = alpacaVenue && "paper_trading" in alpacaVenue ? alpacaVenue.paper_trading : undefined
+  const alpacaAccess = alpacaVenue && "access" in alpacaVenue ? alpacaVenue.access : "no order record in config.json"
 
   return (
     <section className="border border-[#1c2533] bg-[#0c1018]" data-testid="risk-desk">
@@ -32,7 +33,13 @@ export function RiskDesk({ compact = false }: { compact?: boolean }) {
         <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#f59e0b]">RISK</p>
         <h2 className="text-[14px] font-semibold text-white">Risk caps & six-agent pipeline</h2>
         <p className="text-[11px] text-[#8b97a8]">
-          {formatUsd(deskBudget)} paper · 5% / $250 · 25% / $1,250 · 2% / $100 · 10% / $500
+          {formatUsd(deskBudget)} paper · {config.operator_limits.MAX_POSITION_PCT}% / {formatUsd(maxPositionUsd)} ·{" "}
+          {config.operator_limits.MAX_EXPOSURE_PCT}% / {formatUsd(maxExposureUsd)} ·{" "}
+          {config.operator_limits.DAILY_LOSS_LIMIT.pct_of_account}% / {formatUsd(dailyLossUsd)} ·{" "}
+          {config.operator_limits.MAX_DRAWDOWN_PCT}% / {formatUsd(maxDrawdownUsd)}
+        </p>
+        <p className="text-[11px] text-[#8b97a8]" data-testid="risk-hours">
+          New trades: {tradingHoursLabel}
         </p>
       </header>
       <div className="grid gap-px bg-[#1c2533] sm:grid-cols-2 xl:grid-cols-4">
@@ -61,7 +68,7 @@ export function RiskDesk({ compact = false }: { compact?: boolean }) {
           <p className="font-mono text-[10px] uppercase text-[#8b97a8]">Paper fills</p>
           <p className="text-[13px] text-white">0 paper fills</p>
           <p className="mt-1 text-[11px] text-[#8b97a8]">
-            paper_fills = {String(config.account.paper_fills)} · Alpaca orders_placed = {paperTrading?.orders_placed ?? 0}
+            paper_fills = {String(config.account.paper_fills)} · {alpacaAccess}
           </p>
         </div>
       </div>
@@ -90,6 +97,10 @@ export function RiskDesk({ compact = false }: { compact?: boolean }) {
       </div>
       {!compact ? (
         <div className="max-h-[50vh] overflow-auto border-t border-[#1c2533] p-3">
+          <p className="mb-2 text-[11px] leading-4 text-[#8b97a8]">
+            Current caps above are computed from config.json. The risk.md review below is the prior desk record and still
+            quotes the $5,000 figures from that run.
+          </p>
           <MarkdownView source={riskMd} />
         </div>
       ) : null}
