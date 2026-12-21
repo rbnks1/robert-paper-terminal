@@ -1,0 +1,8 @@
+{
+  "current_exposure_pct": 0,
+  "open_positions": [],
+  "approved_pending_pct": 0,
+  "currency": "USD",
+  "equity": 5000,
+  "note": "Exposure is zero unless the operator supplied positions. No fills were booked. No orders were sent. Equity field updated 2026-12-20 to the $5,000 paper account from config.json; exposure unchanged."
+}

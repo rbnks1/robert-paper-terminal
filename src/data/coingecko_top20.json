@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false",
+    "fetched_at": "2026-12-20T17:22:15-05:00",
+    "attempt": 1,
+    "source": "CoinGecko coins/markets volume_desc",
+    "http_status": 200
+  },
+  "rows": [
+    {
+      "rank_by_volume": 1,
+      "id": "tether",
+      "symbol": "USDT",
+      "name": "Tether",
+      "current_price": 0.999573,
+      "total_volume": 25343666502,
+      "market_cap": 170099966224,
+      "price_change_pct_24h": 0.01883,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 2,
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "current_price": 46391,
+      "total_volume": 16494537515,
+      "market_cap": 933546218277,
+      "price_change_pct_24h": -1.52913,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 3,
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "current_price": 1538.09,
+      "total_volume": 6232805882,
+      "market_cap": 188129649060,
+      "price_change_pct_24h": -1.31999,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 4,
+      "id": "usd-coin",
+      "symbol": "USDC",
+      "name": "USDC",
+      "current_price": 0.999784,
+      "total_volume": 6025983133,
+      "market_cap": 69316338002,
+      "price_change_pct_24h": 0.014,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 5,
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
+      "current_price": 59.51,
+      "total_volume": 1675127688,
+      "market_cap": 35447271237,
+      "price_change_pct_24h": -1.01211,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 6,
+      "id": "ripple",
+      "symbol": "XRP",
+      "name": "XRP",
+      "current_price": 0.779725,
+      "total_volume": 770043559,
+      "market_cap": 49700418975,
+      "price_change_pct_24h": -1.74341,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 7,
+      "id": "hyperliquid",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "current_price": 66.88,
+      "total_volume": 476988516,
+      "market_cap": 15740325209,
+      "price_change_pct_24h": 0.67233,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 8,
+      "id": "zcash",
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "current_price": 667.93,
+      "total_volume": 375409246,
+      "market_cap": 11419122711,
+      "price_change_pct_24h": -2.40321,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 9,
+      "id": "dogecoin",
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "current_price": 0.04890297,
+      "total_volume": 320684034,
+      "market_cap": 7687835506,
+      "price_change_pct_24h": -2.30387,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 10,
+      "id": "usd1-wlfi",
+      "symbol": "USD1",
+      "name": "USD1",
+      "current_price": 0.999168,
+      "total_volume": 319313767,
+      "market_cap": 1980226534,
+      "price_change_pct_24h": 0.02649,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 11,
+      "id": "ethena",
+      "symbol": "ENA",
+      "name": "Ethena",
+      "current_price": 0.125088,
+      "total_volume": 294018858,
+      "market_cap": 1701220588,
+      "price_change_pct_24h": -8.94421,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 12,
+      "id": "binancecoin",
+      "symbol": "BNB",
+      "name": "BNB",
+      "current_price": 450.59,
+      "total_volume": 268747333,
+      "market_cap": 59258479498,
+      "price_change_pct_24h": -0.84521,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 13,
+      "id": "tron",
+      "symbol": "TRX",
+      "name": "TRON",
+      "current_price": 0.280093,
+      "total_volume": 242607960,
+      "market_cap": 26636148416,
+      "price_change_pct_24h": -1.06384,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 14,
+      "id": "ripple-usd",
+      "symbol": "RLUSD",
+      "name": "Ripple USD",
+      "current_price": 0.999878,
+      "total_volume": 239663424,
+      "market_cap": 3067153699,
+      "price_change_pct_24h": 0.0087,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 15,
+      "id": "near",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
+      "current_price": 2.33,
+      "total_volume": 226738795,
+      "market_cap": 3057387824,
+      "price_change_pct_24h": -4.26519,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 16,
+      "id": "starknet",
+      "symbol": "STRK",
+      "name": "Starknet",
+      "current_price": 0.052792,
+      "total_volume": 219081217,
+      "market_cap": 426437170,
+      "price_change_pct_24h": 18.63273,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 17,
+      "id": "uniswap",
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "current_price": 4.41,
+      "total_volume": 193934914,
+      "market_cap": 2673197370,
+      "price_change_pct_24h": -2.70466,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 18,
+      "id": "united-stables",
+      "symbol": "U",
+      "name": "United Stables",
+      "current_price": 1.0,
+      "total_volume": 186769087,
+      "market_cap": 1781111046,
+      "price_change_pct_24h": 0.03217,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 19,
+      "id": "cardano",
+      "symbol": "ADA",
+      "name": "Cardano",
+      "current_price": 0.1322,
+      "total_volume": 183873077,
+      "market_cap": 4972549571,
+      "price_change_pct_24h": -1.22257,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    },
+    {
+      "rank_by_volume": 20,
+      "id": "sui",
+      "symbol": "SUI",
+      "name": "Sui",
+      "current_price": 0.584824,
+      "total_volume": 177086780,
+      "market_cap": 2432586599,
+      "price_change_pct_24h": -3.95989,
+      "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=20&page=1&sparkline=false"
+    }
+  ],
+  "error": null
+}

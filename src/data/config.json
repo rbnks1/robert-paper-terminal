@@ -1,0 +1,1131 @@
+{
+  "_readme": "Operator risk limits were supplied by Robert Broccoli in chat on 2026-11-29. ACCOUNT_EQUITY was set to 300 USD and the complete setup was approved in chat on 2026-11-29 22:54 ET. That approval is for setup only: live orders still need per-order approval in chat, and no venue is connected. EXECUTOR only writes pending-approval tickets and never sends an order. No simulated or paper fills. 2026-12-20: Robert switched the desk to a $5,000 paper account with Alpaca Paper Trading as the paper venue (connected via REST API 2026-12-20). Percentage risk limits are unchanged. live_trading_enabled stays false and every order still needs per-order approval. 2026-12-20: Alpaca Paper connected via REST API (https://paper-api.alpaca.markets/v2) using Robert's Vault API keys; GET /v2/account verified HTTP 200 on 2026-12-20: status ACTIVE, crypto_status ACTIVE (stocks + crypto), Alpaca paper equity $100,000 (Alpaca default paper balance). The desk budget stays Robert's $5,000. Connection is read-only from the desk: no paper or live order has been placed, previewed or sent.",
+  "operator_limits": {
+    "MARKETS": {
+      "scope": "all",
+      "description": "Major crypto (BTC, ETH, SOL), top 20 crypto by 24h volume, and US stocks and ETFs.",
+      "crypto_majors": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "crypto_top_n_by_volume": 20,
+      "us_equities": [
+        "stocks",
+        "ETFs"
+      ]
+    },
+    "MAX_POSITION_PCT": 5,
+    "MAX_EXPOSURE_PCT": 25,
+    "DAILY_LOSS_LIMIT": {
+      "pct_of_account": 2
+    },
+    "MAX_DRAWDOWN_PCT": 10,
+    "DATA_AGE_LIMIT": "PT5M",
+    "TRADING_HOURS": {
+      "desk": "24/7",
+      "crypto": {
+        "mode": "24/7"
+      },
+      "us_equities": {
+        "mode": "regular_session_only",
+        "tz": "America/New_York",
+        "start": "09:30",
+        "end": "16:00",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "note": "Desk hours are 24/7, but US stocks and ETFs may only be traded during the NYSE/Nasdaq regular session."
+      }
+    }
+  },
+  "operator_limits_source": {
+    "provided_by": "Robert Broccoli",
+    "date": "2026-11-29",
+    "timezone": "America/New_York",
+    "note": "Limits supplied by Robert in chat on 2026-11-29. 'All' markets is interpreted as major crypto (BTC, ETH, SOL), top 20 crypto by volume, and US stocks and ETFs. Trading hours 24/7 means crypto anytime; US stocks and ETFs remain tradable only during their actual market session. Mode is LIVE, with operator approval required per order.",
+    "account_equity": {
+      "value": 300,
+      "currency": "USD",
+      "provided_by": "Robert Broccoli",
+      "date": "2026-11-29",
+      "time_et": "2026-11-29 22:54 ET"
+    },
+    "setup_approval": {
+      "approved": true,
+      "scope": "complete setup only",
+      "approved_by": "Robert Broccoli",
+      "time_et": "2026-11-29 22:54 ET",
+      "does_not_authorize": [
+        "any live order",
+        "any venue connection",
+        "any simulated fill"
+      ]
+    }
+  },
+  "account": {
+    "equity": 5000,
+    "ACCOUNT_EQUITY": 5000,
+    "currency": "USD",
+    "daily_pnl": null,
+    "daily_pnl_pct": null,
+    "drawdown_pct": null,
+    "peak_equity": null,
+    "current_exposure_pct": 0,
+    "open_positions": [],
+    "mode": "paper",
+    "live_trading_enabled": false,
+    "per_order_approval_required": true,
+    "setup_approved": true,
+    "monitoring_enabled": true,
+    "simulate_trades": false,
+    "paper_fills": false,
+    "_comment": "ACCOUNT_EQUITY = 5000 USD paper account, set from Robert's instruction on 2026-12-20 (previously 300 USD, set 2026-11-29 22:54 ET). Mode is paper. live_trading_enabled stays false. Per-order approval stays required. paper_fills stays false: EXECUTOR only prepares unsent tickets, and any paper order on Alpaca still needs Robert's approval for that specific order.",
+    "setup_approved_at": "2026-11-29T22:54:00-05:00",
+    "setup_approved_by": "Robert Broccoli",
+    "setup_approval_scope": "complete setup only; does not authorize any live order",
+    "account_equity_history": [
+      {
+        "value": 300,
+        "currency": "USD",
+        "mode": "live",
+        "set_et": "2026-11-29 22:54 ET",
+        "by": "Robert Broccoli"
+      },
+      {
+        "value": 5000,
+        "currency": "USD",
+        "mode": "paper",
+        "set_et": "2026-12-20",
+        "by": "Robert Broccoli",
+        "instruction": "Connect it to alpaca, give it $5000 ... paper trading first"
+      }
+    ],
+    "paper_venue": "alpaca"
+  },
+  "execution_venues": [
+    {
+      "name": "Kraken",
+      "id": "kraken",
+      "asset_classes": [
+        "crypto"
+      ],
+      "status": "not connected"
+    },
+    {
+      "name": "Coinbase",
+      "id": "coinbase",
+      "asset_classes": [
+        "crypto"
+      ],
+      "status": "not connected"
+    },
+    {
+      "name": "Alpaca",
+      "id": "alpaca",
+      "asset_classes": [
+        "us_equities"
+      ],
+      "status": "paper connected (REST API, read-only)",
+      "note": "Alpaca Paper connected via REST API https://paper-api.alpaca.markets/v2, verified 2026-12-20. Alpaca paper account status ACTIVE (stocks + crypto). Alpaca paper equity $100,000; desk budget $5,000. Live Alpaca is not connected. No paper or live order has been placed.",
+      "paper_trading": {
+        "chosen": true,
+        "account_usd": 5000,
+        "status": "connected",
+        "connection": "REST API",
+        "base_url": "https://paper-api.alpaca.markets/v2",
+        "verified": "2026-12-20",
+        "account_status": "ACTIVE",
+        "crypto_status": "ACTIVE",
+        "asset_classes": [
+          "stocks",
+          "ETFs",
+          "crypto"
+        ],
+        "alpaca_paper_equity_usd": 100000,
+        "desk_budget_usd": 5000,
+        "access": "read-only from desk (scripts/alpaca_paper.py); credentials in Vault env vars, never stored in files",
+        "orders_placed": 0
+      }
+    },
+    {
+      "name": "Robinhood",
+      "id": "robinhood",
+      "asset_classes": [
+        "crypto",
+        "us_equities"
+      ],
+      "status": "not connected"
+    },
+    {
+      "name": "Interactive Brokers",
+      "id": "ibkr",
+      "asset_classes": [
+        "us_equities"
+      ],
+      "status": "not connected"
+    }
+  ],
+  "execution_routing": {
+    "crypto": [
+      "kraken",
+      "coinbase",
+      "robinhood"
+    ],
+    "us_equities": [
+      "alpaca",
+      "robinhood",
+      "ibkr"
+    ],
+    "note": "EXECUTOR writes one venue-specific ticket per route into desk/pending_approval.json. Venues are not connected. Nothing is sent."
+  },
+  "data_sources": [
+    {
+      "name": "kraken_public_rest",
+      "base_url": "https://api.kraken.com/0/public",
+      "needs_api_key": false,
+      "asset_classes": [
+        "crypto"
+      ],
+      "docs": "https://docs.kraken.com/api/docs/spot-rest-public/get-ticker-information"
+    },
+    {
+      "name": "coingecko_public_rest",
+      "base_url": "https://api.coingecko.com/api/v3",
+      "needs_api_key": false,
+      "asset_classes": [
+        "crypto"
+      ],
+      "docs": "https://docs.coingecko.com/v3.0.1/reference/coins-markets",
+      "use": "Rank top 20 crypto by 24h volume. Not an execution venue."
+    },
+    {
+      "name": "yahoo_finance_public_chart",
+      "base_url": "https://query1.finance.yahoo.com/v8/finance/chart",
+      "needs_api_key": false,
+      "asset_classes": [
+        "us_equities"
+      ],
+      "docs": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=1mo",
+      "use": "Public delayed US stock and ETF quotes and daily volume. Not an execution venue. Not a complete listing of all US names; Scout uses a documented liquid-universe probe."
+    },
+    {
+      "name": "coindesk_rss",
+      "base_url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "needs_api_key": false,
+      "asset_classes": [
+        "crypto",
+        "us_equities"
+      ],
+      "use": "Public news/catalyst feed with timestamps and links."
+    },
+    {
+      "name": "cointelegraph_rss",
+      "base_url": "https://cointelegraph.com/rss",
+      "needs_api_key": false,
+      "asset_classes": [
+        "crypto",
+        "us_equities"
+      ],
+      "use": "Public news/catalyst feed with timestamps and links."
+    },
+    {
+      "name": "yahoo_finance_headlines_rss",
+      "base_url": "https://feeds.finance.yahoo.com/rss/2.0/headline",
+      "needs_api_key": false,
+      "asset_classes": [
+        "crypto",
+        "us_equities"
+      ],
+      "use": "Public news/catalyst feed with timestamps and links."
+    },
+    {
+      "name": "sec_edgar_atom",
+      "base_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&output=atom",
+      "needs_api_key": false,
+      "asset_classes": [
+        "crypto",
+        "us_equities"
+      ],
+      "use": "Public news/catalyst feed with timestamps and links."
+    }
+  ],
+  "data_source": {
+    "name": "kraken_public_rest",
+    "base_url": "https://api.kraken.com/0/public",
+    "needs_api_key": false,
+    "docs": "https://docs.kraken.com/api/docs/spot-rest-public/get-ticker-information"
+  },
+  "scout_heuristics": {
+    "_comment": "Detection settings only. They are not operator risk limits and do not authorize a trade.",
+    "quote_suffixes": [
+      "USD",
+      "ZUSD"
+    ],
+    "exclude_pair_substrings": [
+      ".d",
+      "AUD",
+      "CAD",
+      "EUR",
+      "GBP",
+      "JPY",
+      "CHF",
+      "USDT",
+      "USDC",
+      "DAI",
+      "PYUSD"
+    ],
+    "ticker_batch_size": 20,
+    "ohlc_interval_minutes": 1440,
+    "ohlc_lookback_days": 15,
+    "candidate_pool_by_24h_volume": 40,
+    "unusual_volume_ratio": 1.5,
+    "surface_top_n_crypto": 5,
+    "surface_top_n_equities": 5,
+    "request_timeout_seconds": 20,
+    "pause_between_requests_seconds": 0.25,
+    "us_equity_probe": {
+      "comment": "Documented liquid-universe probe of US stocks and ETFs. Not a claim that every US listing was scanned.",
+      "stocks": [
+        "AAPL",
+        "MSFT",
+        "NVDA",
+        "AMZN",
+        "GOOGL",
+        "META",
+        "TSLA",
+        "AVGO",
+        "JPM",
+        "UNH",
+        "V",
+        "XOM",
+        "LLY",
+        "JNJ",
+        "WMT",
+        "AMD",
+        "NFLX",
+        "BAC",
+        "COST",
+        "ORCL"
+      ],
+      "etfs": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "DIA",
+        "VTI",
+        "TLT",
+        "GLD",
+        "SLV",
+        "SMH",
+        "XLF",
+        "XLE",
+        "ARKK",
+        "IBIT",
+        "HYG"
+      ],
+      "international_etfs": [
+        "FXI",
+        "MCHI",
+        "KWEB",
+        "EWJ",
+        "DXJ",
+        "EFA",
+        "EEM",
+        "VEA",
+        "VWO"
+      ],
+      "international_adrs": [
+        "BABA",
+        "PDD",
+        "JD",
+        "SONY",
+        "TM",
+        "TSM"
+      ],
+      "quantum_etfs": [
+        "QTUM",
+        "QTUP",
+        "WQTM",
+        "QC",
+        "XQBT",
+        "CHPX"
+      ],
+      "international_note": "Added 2026-12-20 at Robert's request: US-listed international ETFs and ADRs (China, Japan, broad international/Europe/EM/Taiwan). All 15 verified active and tradable on Alpaca Paper via GET /v2/assets on 2026-12-20. These are US listings; Alpaca does not offer direct foreign exchanges.",
+      "quantum_note": "Added 2026-12-20 at Robert's request: all six unleveraged quantum ETFs, verified active and tradable on Alpaca Paper via GET /v2/assets on 2026-12-20. QTUP (from 2026-06-09), QC (from 2026-12-09) and XQBT (from 2026-08-19) have short Yahoo history and are excluded from daily backtests needing 300+ bars.",
+      "alpaca_verified": "2026-12-20"
+    }
+  },
+  "harness": {
+    "retry_cap": 3,
+    "timezone": "America/New_York",
+    "desk_dir": "desk",
+    "receipts_file": "desk/receipts.jsonl",
+    "handoff_file": "HANDOFF.md",
+    "state_file": "state.json",
+    "dashboard_file": "dashboard.html",
+    "pending_approval_file": "desk/pending_approval.json",
+    "friction_gate": {
+      "max_fees_and_slippage_share_of_expected_edge": 0.5,
+      "_comment": "Harness quality gate, not an operator risk limit. If expected edge is missing, BLOCK. If estimated fees+slippage exceed 50% of the stated expected edge, BLOCK. Do not invent an edge, a fee, or a spread."
+    }
+  },
+  "venue_minimums": {
+    "_comment": "Sourced public minimums only. If a venue minimum is unknown, RISK must not infer one and cannot use that venue to justify size.",
+    "kraken": {
+      "source": "https://api.kraken.com/0/public/AssetPairs",
+      "fields": [
+        "ordermin",
+        "costmin"
+      ],
+      "note": "Minimum notional is max(ordermin * last price, costmin). Pair-specific values come from the current Scout raw file or a fresh public AssetPairs call."
+    },
+    "coinbase": {
+      "source": "https://api.exchange.coinbase.com/products",
+      "fields": [
+        "min_market_funds"
+      ],
+      "note": "Use min_market_funds when the product is listed and online. If the product is missing, Coinbase cannot be used to justify size."
+    },
+    "alpaca": {
+      "asset_class": "us_equities",
+      "fractional_min_notional_usd": 1,
+      "fractional_docs": "https://docs.alpaca.markets/us/docs/fractional-trading",
+      "whole_share_min": "1 share * last price, if the name is not fractionable",
+      "note": "Fractionable flag cannot be verified while the venue is not connected. If unverified, RISK treats the conservative floor as 1 share * last price."
+    },
+    "ibkr": {
+      "asset_class": "us_equities",
+      "fractional_min_notional_usd": 1,
+      "fractional_docs": "https://www.interactivebrokers.com/en/trading/fractional-trading.php",
+      "whole_share_min": "1 share * last price, if the name is not eligible for fractionals",
+      "note": "Eligibility cannot be verified while the venue is not connected. If unverified, RISK treats the conservative floor as 1 share * last price."
+    },
+    "robinhood": {
+      "crypto_min_notional_usd": null,
+      "us_equities_min_notional_usd": null,
+      "note": "No official public minimum was sourced without a login. RISK must not infer a Robinhood minimum and cannot use Robinhood to justify size."
+    }
+  },
+  "strategy": {
+    "_comment": "Documented strategy parameters (see STRATEGY.md). Not operator risk limits. Risk may only reduce or block size.",
+    "name": "volume_breakout_continuation",
+    "lookback_high_bars": 20,
+    "volume_lookback_bars": 20,
+    "volume_multiple": 1.5,
+    "atr_period": 14,
+    "stop_atr_multiple": 1.5,
+    "target_r_multiple": 2.0,
+    "min_24h_notional_usd": 1000000,
+    "max_spread_bps": 40,
+    "taker_fee_pct": 0.8,
+    "taker_fee_source": "https://www.kraken.com/pro/fees (Kraken Pro Tier 1, $0+ 30-day spot volume): spot taker 0.80%",
+    "direction": "long",
+    "leverage": "none — spot only",
+    "min_resolved_trades_to_trust_edge": 10
+  },
+  "news_sources": {
+    "_comment": "Keyless public RSS/Atom. News may be older than DATA_AGE_LIMIT; every item must have a timestamp and a link. Prices still must be fresh.",
+    "feeds": [
+      {
+        "id": "coindesk",
+        "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"
+      },
+      {
+        "id": "cointelegraph",
+        "url": "https://cointelegraph.com/rss"
+      },
+      {
+        "id": "yahoo_finance",
+        "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BTC-USD,ETH-USD,SOL-USD,SPY,QQQ,IWM,TLT,GLD,SLV,TSLA,AAPL,MSFT,NVDA,AMZN,META,IBIT,FXI,MCHI,KWEB,EWJ,DXJ,EFA,EEM,VEA,VWO,BABA,PDD,JD,SONY,TM,TSM,QTUM,QTUP,WQTM,QC,XQBT,CHPX&region=US&lang=en-US"
+      },
+      {
+        "id": "sec_edgar",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&count=40&output=atom"
+      }
+    ]
+  },
+  "paper_trading": {
+    "enabled_for": "paper only",
+    "venue": "alpaca",
+    "venue_name": "Alpaca Paper Trading",
+    "account_usd": 5000,
+    "connection_status": "connected via REST API (verified 2026-12-20)",
+    "scanner_routine": "paused (resume only when Robert says so)",
+    "set_by": "Robert Broccoli",
+    "set_date": "2026-12-20",
+    "note": "Paper trading only. No live orders, no previews of live orders, no money moved. Every order still needs Robert's per-order approval in chat. 2026-12-20: Alpaca Paper connected via REST API (https://paper-api.alpaca.markets/v2) using Robert's Vault API keys; GET /v2/account verified HTTP 200 on 2026-12-20: status ACTIVE, crypto_status ACTIVE (stocks + crypto), Alpaca paper equity $100,000 (Alpaca default paper balance). The desk budget stays Robert's $5,000. Connection is read-only from the desk: no paper or live order has been placed, previewed or sent.",
+    "connection": "REST API",
+    "base_url": "https://paper-api.alpaca.markets/v2",
+    "verified": "2026-12-20",
+    "alpaca_account_status": "ACTIVE (stocks + crypto)",
+    "alpaca_paper_equity_usd": 100000,
+    "desk_budget_usd": 5000
+  },
+  "strategies_library": {
+    "_comment": "Catalog of documented strategies (see STRATEGY.md and strategies/). Research catalog only: it does not change the active scanning rule, risk limits, paper mode, or per-order approval. No strategy here may place or preview an order.",
+    "active_scan_strategy": "S01_VOLUME_BREAKOUT",
+    "active_scan_note": "The scanner and run_desk.py still use volume_breakout_continuation (STRATEGY.md). All other strategies are research-only until Robert chooses otherwise.",
+    "count_total": 32,
+    "count_daily_swing_rotation": 12,
+    "count_day_trading": 20,
+    "modules": {
+      "daily": "scripts/strategy_library.py",
+      "intraday": "scripts/daytrade_library.py",
+      "backtest": "scripts/research_backtest.py --library"
+    },
+    "leaderboard": "desk/backtests.md",
+    "cost_assumptions": {
+      "us_equities": "Alpaca 0% commission + 5 bps slippage per side",
+      "crypto_alpaca": "0.25% taker (Tier 1) + 5 bps slippage per side",
+      "crypto_kraken_comparison": "0.80% taker per side"
+    },
+    "strategies": [
+      {
+        "id": "S01_VOLUME_BREAKOUT",
+        "name": "Volume Breakout Continuation",
+        "family": "breakout",
+        "kind": "per_asset",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Existing desk baseline: close above the prior 20-bar high on at least 1.5x average volume.",
+        "entry": "Close > highest high of the prior 20 bars AND volume >= 1.5x mean volume of the prior 20 bars.",
+        "exit": "2R target (entry + 2 x (entry - stop)).",
+        "stop": "Entry - 1.5 x ATR(14) at the signal bar.",
+        "params": {
+          "lookback": 20,
+          "vol_lookback": 20,
+          "vol_mult": 1.5,
+          "atr_period": 14,
+          "stop_atr": 1.5,
+          "target_r": 2.0,
+          "stop_from_entry_atr": true
+        },
+        "spec_file": "strategies/01_volume_breakout.md",
+        "status": "active_scan"
+      },
+      {
+        "id": "S02_SMA_50_200",
+        "name": "Dual Moving Average Trend (50/200)",
+        "family": "trend",
+        "kind": "per_asset",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Be long while the 50-day SMA is above the 200-day SMA.",
+        "entry": "SMA(50) > SMA(200) at the close (enter next open).",
+        "exit": "SMA(50) < SMA(200) at the close (exit next open).",
+        "stop": "None (signal exit only).",
+        "params": {
+          "fast": 50,
+          "slow": 200
+        },
+        "spec_file": "strategies/02_sma_50_200.md",
+        "status": "research_only"
+      },
+      {
+        "id": "S03_TSMOM_12M",
+        "name": "12-Month Time-Series Momentum",
+        "family": "momentum",
+        "kind": "per_asset",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Monthly: hold while the trailing 12-month return is positive, else cash.",
+        "entry": "Month-end close: close / close 252 bars earlier - 1 > 0 (enter next open).",
+        "exit": "Month-end close: trailing 12-month return <= 0 (exit next open).",
+        "stop": "None (monthly decision is the exit).",
+        "params": {
+          "lookback_bars": 252
+        },
+        "spec_file": "strategies/03_tsmom_12m.md",
+        "status": "research_only"
+      },
+      {
+        "id": "S04_DUAL_MOMENTUM_ETF",
+        "name": "Dual Momentum ETF Rotation (US)",
+        "family": "rotation",
+        "kind": "portfolio",
+        "markets": [
+          "us_equities"
+        ],
+        "summary": "Monthly: hold the ETF with the best 12-month return among SPY, QQQ, IWM, TLT, GLD, SLV, only if that return is positive; otherwise cash.",
+        "entry": "Month-end: top relative 12-month momentum ETF with 12-month return > 0.",
+        "exit": "Next month-end: rotate to the new leader, or to cash if the leader's 12-month return <= 0.",
+        "stop": "None (monthly rotation).",
+        "params": {
+          "lookback_bars": 252,
+          "top_k": 1,
+          "min_names": 6,
+          "universe": [
+            "SPY",
+            "QQQ",
+            "IWM",
+            "TLT",
+            "GLD",
+            "SLV"
+          ]
+        },
+        "spec_file": "strategies/04_dual_momentum_etf.md",
+        "status": "research_only"
+      },
+      {
+        "id": "S04B_DUAL_MOMENTUM_GLOBAL",
+        "name": "Dual Momentum ETF Rotation (US + International)",
+        "family": "rotation",
+        "kind": "portfolio",
+        "markets": [
+          "us_equities"
+        ],
+        "summary": "Same dual-momentum rule with US-listed international ETFs added: SPY, QQQ, IWM, TLT, GLD, SLV, EFA, EEM, FXI, EWJ.",
+        "entry": "Month-end: top relative 12-month momentum ETF with 12-month return > 0.",
+        "exit": "Next month-end: rotate to the new leader, or to cash if the leader's 12-month return <= 0.",
+        "stop": "None (monthly rotation).",
+        "params": {
+          "lookback_bars": 252,
+          "top_k": 1,
+          "min_names": 10,
+          "universe": [
+            "SPY",
+            "QQQ",
+            "IWM",
+            "TLT",
+            "GLD",
+            "SLV",
+            "EFA",
+            "EEM",
+            "FXI",
+            "EWJ"
+          ]
+        },
+        "spec_file": "strategies/04b_dual_momentum_global.md",
+        "status": "research_only"
+      },
+      {
+        "id": "S05_RSI2_MEAN_REVERSION",
+        "name": "RSI(2) Short-Term Mean Reversion",
+        "family": "mean_reversion",
+        "kind": "per_asset",
+        "markets": [
+          "us_equities"
+        ],
+        "summary": "Connors-style: buy oversold dips in an uptrend, sell the bounce.",
+        "entry": "Close > SMA(200) AND RSI(2) < 10 (enter next open).",
+        "exit": "Close > SMA(5) (exit next open).",
+        "stop": "None (signal exit only).",
+        "params": {
+          "trend_sma": 200,
+          "rsi_entry": 10,
+          "exit_sma": 5
+        },
+        "spec_file": "strategies/05_rsi2_mean_reversion.md",
+        "status": "research_only"
+      },
+      {
+        "id": "S06_PULLBACK_3DAY",
+        "name": "3-Day Pullback in Uptrend",
+        "family": "mean_reversion",
+        "kind": "per_asset",
+        "markets": [
+          "us_equities"
+        ],
+        "summary": "Buy after three lower closes while above the 200-day SMA.",
+        "entry": "Close > SMA(200) AND three consecutive lower closes (enter next open).",
+        "exit": "Close > highest high of the prior 5 bars (exit next open).",
+        "stop": "None (signal exit only).",
+        "params": {
+          "trend_sma": 200,
+          "exit_high_bars": 5
+        },
+        "spec_file": "strategies/06_pullback_3day.md",
+        "status": "research_only"
+      },
+      {
+        "id": "S07_DONCHIAN_20_10",
+        "name": "Donchian Channel Breakout (20/10)",
+        "family": "breakout",
+        "kind": "per_asset",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Turtle-style trend: buy a 20-day breakout, exit on a 10-day low.",
+        "entry": "Close > highest high of the prior 20 bars (enter next open).",
+        "exit": "Close < lowest low of the prior 10 bars (exit next open).",
+        "stop": "None beyond the 10-day exit channel.",
+        "params": {
+          "entry_bars": 20,
+          "exit_bars": 10
+        },
+        "spec_file": "strategies/07_donchian_20_10.md",
+        "status": "research_only"
+      },
+      {
+        "id": "S08_BOLLINGER_BREAKOUT",
+        "name": "Bollinger Band Breakout",
+        "family": "breakout",
+        "kind": "per_asset",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy strength when the close pushes above the upper 20-day, 2-sigma band.",
+        "entry": "Close > SMA(20) + 2 x stdev(20) (enter next open).",
+        "exit": "Close < SMA(20) (exit next open).",
+        "stop": "None (middle-band exit).",
+        "params": {
+          "n": 20,
+          "k": 2.0
+        },
+        "spec_file": "strategies/08_bollinger_breakout.md",
+        "status": "research_only"
+      },
+      {
+        "id": "S09_BOLLINGER_MEAN_REVERSION",
+        "name": "Bollinger Band Mean Reversion",
+        "family": "mean_reversion",
+        "kind": "per_asset",
+        "markets": [
+          "us_equities"
+        ],
+        "summary": "Buy when price closes below the lower band while still above the 200-day SMA.",
+        "entry": "Close < SMA(20) - 2 x stdev(20) AND close > SMA(200) (enter next open).",
+        "exit": "Close >= SMA(20) (exit next open).",
+        "stop": "None (middle-band exit).",
+        "params": {
+          "n": 20,
+          "k": 2.0,
+          "trend_sma": 200
+        },
+        "spec_file": "strategies/09_bollinger_mean_reversion.md",
+        "status": "research_only"
+      },
+      {
+        "id": "S10_RS_LEADERS",
+        "name": "Relative Strength Leader Momentum",
+        "family": "rotation",
+        "kind": "portfolio",
+        "markets": [
+          "us_equities"
+        ],
+        "summary": "Weekly: hold the top 3 names by 60-day return among those above their 50-day SMA, each with a 3xATR trailing stop.",
+        "entry": "Weekly close: top 3 by 60-bar return with close > SMA(50).",
+        "exit": "Weekly rebalance drops the name, or the 3 x ATR(14) trailing stop is hit.",
+        "stop": "Trailing stop = highest close since entry - 3 x ATR(14), ratchets up only.",
+        "params": {
+          "lookback_bars": 60,
+          "trend_sma": 50,
+          "top_k": 3,
+          "atr_period": 14,
+          "trail_atr": 3.0
+        },
+        "spec_file": "strategies/10_rs_leaders.md",
+        "status": "research_only"
+      },
+      {
+        "id": "S11_CRYPTO_TREND_ATR",
+        "name": "Crypto Trend + ATR Stop",
+        "family": "trend",
+        "kind": "per_asset",
+        "markets": [
+          "crypto"
+        ],
+        "summary": "BTC, ETH, SOL: long while above the 50-day SMA, protected by a 3xATR trailing stop.",
+        "entry": "Close > SMA(50) (enter next open).",
+        "exit": "Close < SMA(50) (exit next open), or the trailing stop is hit.",
+        "stop": "Trailing stop = highest close since entry - 3 x ATR(14), ratchets up only.",
+        "params": {
+          "trend_sma": 50,
+          "atr_period": 14,
+          "trail_atr": 3.0
+        },
+        "spec_file": "strategies/11_crypto_trend_atr.md",
+        "status": "research_only"
+      },
+      {
+        "id": "D01_ORB_15M",
+        "name": "Opening Range Breakout (15 min)",
+        "family": "breakout",
+        "interval": "5m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy a break above the high of the first 15 minutes; stop at the opening-range low; flat at the close.",
+        "entry": "5m close > high of the first 15 minutes (09:30-09:45 ET).",
+        "exit": "Session close.",
+        "stop": "Opening-range low.",
+        "why_popular": "Toby Crabel popularised opening-range breakouts (Day Trading with Short Term Price Patterns, 1990); Zarattini & Aziz (2023) published 'Can Day Trading Really Be Profitable?' testing a 5-minute ORB on US stocks.",
+        "spec_file": "strategies/D01_orb_15m.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D02_ORB_30M",
+        "name": "Opening Range Breakout (30 min)",
+        "family": "breakout",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy a break above the high of the first 30 minutes; stop at the opening-range low; flat at the close.",
+        "entry": "15m close > high of the first 30 minutes.",
+        "exit": "Session close.",
+        "stop": "Opening-range low.",
+        "why_popular": "The 30-minute opening range is the classic floor-trader variant of Crabel's opening-range breakout.",
+        "spec_file": "strategies/D02_orb_30m.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D03_NOISE_AREA_MOMENTUM",
+        "name": "Intraday Noise-Area Momentum",
+        "family": "momentum",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy when price breaks above a noise band built from the average move at the same time of day over the prior 14 sessions.",
+        "entry": "On a 30-minute checkpoint, close > max(open, prior close) x (1 + sigma), sigma = average |close/open - 1| at that time over the prior 14 sessions.",
+        "exit": "Close falls back below the upper noise boundary or below VWAP; otherwise session close.",
+        "stop": "VWAP / boundary exit.",
+        "why_popular": "Zarattini, Aziz & Barbon, 'Beat the Market: An Effective Intraday Momentum Strategy for S&P500 ETF (SPY)' (2024) reported strong results for this noise-area rule.",
+        "spec_file": "strategies/D03_noise_area_momentum.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D04_VWAP_RECLAIM",
+        "name": "VWAP Reclaim / Pullback Continuation",
+        "family": "trend",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "After a dip below VWAP, buy the close back above VWAP while price is above the day's open.",
+        "entry": "Close crosses back above session VWAP after trading below it, and close > session open.",
+        "exit": "Close below VWAP, or session close.",
+        "stop": "VWAP exit.",
+        "why_popular": "VWAP is the standard institutional execution benchmark; reclaim/pullback-to-VWAP entries are a core day-trading setup taught by prop firms and educators such as Aziz (How to Day Trade for a Living).",
+        "spec_file": "strategies/D04_vwap_reclaim.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D05_VWAP_MEAN_REVERSION",
+        "name": "VWAP Mean Reversion",
+        "family": "mean_reversion",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy when price is stretched at least 0.5% below VWAP with RSI(7) under 30; exit back at VWAP.",
+        "entry": "Close < VWAP x 0.995 and RSI(7) < 30.",
+        "exit": "Close >= VWAP, or session close.",
+        "stop": "None (VWAP exit).",
+        "why_popular": "Mean reversion to VWAP is a widely used intraday fade, based on VWAP acting as the session's fair-value anchor.",
+        "spec_file": "strategies/D05_vwap_mean_reversion.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D06_GAP_AND_GO",
+        "name": "Gap-and-Go Momentum",
+        "family": "momentum",
+        "interval": "15m",
+        "markets": [
+          "us_equities"
+        ],
+        "summary": "Buy continuation after a gap up of at least 1% on heavy opening volume.",
+        "entry": "Open >= 1% above prior close, first-bar volume >= 1.5x its 20-session average, first bar closes green; then a close above the first bar's high within the first 2 hours.",
+        "exit": "Session close.",
+        "stop": "First bar's low.",
+        "why_popular": "Gap-and-go is one of the best-known momentum day-trading setups (e.g. Warrior Trading / Ross Cameron curriculum).",
+        "spec_file": "strategies/D06_gap_and_go.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D07_GAP_FILL_FADE",
+        "name": "Gap-Fill Fade (gap down)",
+        "family": "mean_reversion",
+        "interval": "15m",
+        "markets": [
+          "us_equities"
+        ],
+        "summary": "Long-only fade of a gap down of at least 1%, targeting the prior close.",
+        "entry": "Open <= 1% below prior close, and the second bar closes above the first bar's low; enter next open.",
+        "exit": "Prior close (gap fill) target, stop at the day's low so far, or session close.",
+        "stop": "Day's low after the first two bars.",
+        "why_popular": "Gap fills are a classic statistic-based day trade; gap-down reversals are a staple of gap trading guides.",
+        "spec_file": "strategies/D07_gap_fill_fade.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D08_EMA_9_21_CROSS",
+        "name": "EMA 9/21 Intraday Crossover",
+        "family": "trend",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy when the 9-period EMA crosses above the 21-period EMA.",
+        "entry": "EMA(9) crosses above EMA(21) at the close.",
+        "exit": "EMA(9) crosses back below EMA(21), or session close.",
+        "stop": "EMA exit.",
+        "why_popular": "The 9/21 EMA pair is one of the most commonly used intraday trend-following combinations on retail platforms.",
+        "spec_file": "strategies/D08_ema_9_21_cross.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D09_EMA9_TREND_PULLBACK",
+        "name": "EMA 9 Pullback in Intraday Uptrend",
+        "family": "trend",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "In an uptrend (EMA9 > EMA21), buy a pullback that touches EMA9 and closes back above it and above VWAP.",
+        "entry": "EMA9 > EMA21, low <= EMA9, close > EMA9 and close > VWAP.",
+        "exit": "Close below EMA21, or session close.",
+        "stop": "EMA21 exit.",
+        "why_popular": "Trend-pullback entries to a fast EMA are a standard day-trading continuation method.",
+        "spec_file": "strategies/D09_ema9_trend_pullback.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D10_BULL_FLAG",
+        "name": "Bull Flag / Tight Consolidation Breakout",
+        "family": "breakout",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy the breakout from a tight flag after a strong intraday pole.",
+        "entry": "Pole: >= 1% rise over 3 bars; flag: next 3 bars range <= half the pole range and holding the upper half of the pole; entry on a close above the flag high.",
+        "exit": "Session close.",
+        "stop": "Flag low.",
+        "why_popular": "Bull flags are among the most widely taught intraday continuation patterns (Aziz; Warrior Trading).",
+        "spec_file": "strategies/D10_bull_flag.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D11_RED_TO_GREEN",
+        "name": "Red-to-Green (Prior Close Reclaim)",
+        "family": "momentum",
+        "interval": "15m",
+        "markets": [
+          "us_equities"
+        ],
+        "summary": "Stock opens below the prior close, then reclaims it.",
+        "entry": "Open < prior close, then a close back above the prior close.",
+        "exit": "Session close.",
+        "stop": "Day's low at the signal.",
+        "why_popular": "Red-to-green moves are a popular momentum day-trade trigger popularised by small-cap momentum traders.",
+        "spec_file": "strategies/D11_red_to_green.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D12_PREMARKET_HIGH_BREAKOUT",
+        "name": "Pre-Market High Breakout",
+        "family": "breakout",
+        "interval": "15m",
+        "markets": [
+          "us_equities"
+        ],
+        "summary": "Buy a regular-session close above the pre-market high (04:00-09:30 ET).",
+        "entry": "Close crosses above the pre-market high.",
+        "exit": "Session close.",
+        "stop": "0.5% below the pre-market high.",
+        "why_popular": "Pre-market high breakouts are a common momentum trigger because pre-market highs mark overnight supply.",
+        "spec_file": "strategies/D12_premarket_high_breakout.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D13_FIRST_HOUR_HIGH_BREAKOUT",
+        "name": "First-Hour High Breakout",
+        "family": "breakout",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy a close above the high of the first hour.",
+        "entry": "Close > high of the first 60 minutes.",
+        "exit": "Session close.",
+        "stop": "First-hour low.",
+        "why_popular": "The first-hour range is a classic reference range in day trading; breaking it signals trend days.",
+        "spec_file": "strategies/D13_first_hour_high_breakout.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D14_RSI7_OVERSOLD_BOUNCE",
+        "name": "Intraday RSI(7) Oversold Bounce",
+        "family": "mean_reversion",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy when intraday RSI(7) drops below 20; exit when it recovers above 50.",
+        "entry": "RSI(7) < 20 at the close.",
+        "exit": "RSI(7) > 50, or session close.",
+        "stop": "None.",
+        "why_popular": "Short-period RSI oversold bounces are a standard intraday mean-reversion signal.",
+        "spec_file": "strategies/D14_rsi7_oversold_bounce.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D15_BOLLINGER_SQUEEZE",
+        "name": "Intraday Bollinger Band Squeeze Breakout",
+        "family": "breakout",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy a close above the upper Bollinger band after band width contracts to a 40-bar low.",
+        "entry": "Prior band width within 5% of its 40-bar minimum, and close > SMA20 + 2 sd.",
+        "exit": "Close below SMA20, or session close.",
+        "stop": "Middle-band exit.",
+        "why_popular": "The Bollinger squeeze (John Bollinger) is a well-known volatility-contraction breakout method.",
+        "spec_file": "strategies/D15_bollinger_squeeze.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D16_KELTNER_MEAN_REVERSION",
+        "name": "Keltner Channel Mean Reversion",
+        "family": "mean_reversion",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy when price closes below the lower Keltner channel; exit at the EMA20 midline.",
+        "entry": "Close < EMA20 - 2 x ATR20.",
+        "exit": "Close >= EMA20, or session close.",
+        "stop": "None.",
+        "why_popular": "Keltner channels (Chester Keltner / Linda Raschke) are a standard volatility envelope for fading extensions.",
+        "spec_file": "strategies/D16_keltner_mean_reversion.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D17_MACD_HISTOGRAM_TURN",
+        "name": "MACD Histogram Intraday Momentum Turn",
+        "family": "momentum",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy when the MACD histogram turns positive while price is above VWAP.",
+        "entry": "MACD(12,26,9) histogram crosses above 0 and close > VWAP.",
+        "exit": "Histogram < 0, or session close.",
+        "stop": "None.",
+        "why_popular": "MACD (Gerald Appel) histogram turns are a widely used momentum trigger.",
+        "spec_file": "strategies/D17_macd_histogram_turn.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D18_RVOL_SPIKE",
+        "name": "Relative Volume (RVOL > 2x) Spike Continuation",
+        "family": "momentum",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy a green bar above VWAP whose volume is at least 2x the average for that time slot over the prior 20 sessions.",
+        "entry": "Volume >= 2x time-of-day average, close > open, close > VWAP.",
+        "exit": "Session close.",
+        "stop": "Signal bar low.",
+        "why_popular": "Relative volume is a core momentum day-trading filter (stocks in play, Aziz / Zarattini ORB research uses RVOL).",
+        "spec_file": "strategies/D18_rvol_spike.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D19_POWER_HOUR",
+        "name": "Power Hour (Last-Hour) Trend Continuation",
+        "family": "momentum",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "If price is strong into the last hour, hold it through the close.",
+        "entry": "At 15:00 ET (23:00 UTC crypto): close > VWAP and close in the top 30% of the day's range.",
+        "exit": "Session close.",
+        "stop": "None.",
+        "why_popular": "The last hour ('power hour') concentrates volume and trend continuation; intraday momentum research (e.g. Gao, Han, Li & Zhou 2018, market intraday momentum) links early and late session returns.",
+        "spec_file": "strategies/D19_power_hour.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      },
+      {
+        "id": "D20_INSIDE_BAR_BREAKOUT",
+        "name": "Inside-Bar Intraday Breakout",
+        "family": "breakout",
+        "interval": "15m",
+        "markets": [
+          "us_equities",
+          "crypto"
+        ],
+        "summary": "Buy a close above an inside bar's high while above VWAP.",
+        "entry": "Bar is inside the prior bar, next close > inside-bar high and > VWAP.",
+        "exit": "Session close.",
+        "stop": "Inside-bar low.",
+        "why_popular": "Inside bars (Crabel) mark short-term contraction; their breakouts are a classic price-action setup.",
+        "spec_file": "strategies/D20_inside_bar_breakout.md",
+        "params": {},
+        "kind": "intraday",
+        "status": "research_only"
+      }
+    ]
+  }
+}
